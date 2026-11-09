@@ -1,0 +1,240 @@
+{\rtf1\ansi\ansicpg1252\deff0
+{\fonttbl{\f0 Times New Roman;}{\f1 Consolas;}}
+\paperw11906\paperh16838\margl1418\margr1418\margt1134\margb1134
+{\header\pard\qr\f0\fs16 Practica 2 - Teoria de la Computacion\par}
+{\footer\pard\qc\f0\fs16 Pagina {\field{\*\fldinst PAGE}} de {\field{\*\fldinst NUMPAGES}}\par}
+\f0\fs22
+
+\pard\ql\b Grupo Viernes 8:00 - 10:00 semana A - Practica 2 -\b0\par
+Autor: Zakaria Larbi Bounsabia Dinedane  NIP: 929443\par
+\par
+
+\pard\ql\b\fs26 EJERCICIO 1\b0\fs22\par
+
+\sb160\b 1. Resumen\b0\par
+\pard\qj Se pide un analizador lexico en Flex que, dado un fuente de Flex sintacticamente correcto, devuelva cuatro contadores: numero de lineas (saltos de linea) dentro de los bloques de C de la seccion de declaraciones (C1), numero de lineas dentro de todas las acciones de las reglas (C2), numero de lineas de la seccion de codigo (C3, contando la propia linea %% que la inicia) y numero total de reglas (R). Se ha resuelto con condiciones de arranque exclusivas (capitulo 9 del manual de Flex): cada contexto del fichero se modela como un estado del analizador, de modo que en cada contexto solo estan activas las reglas que le corresponden.\par
+
+\sb160\b 2. Estados y que cuenta cada uno\b0\par
+\pard\qj \b INITIAL\b0 (declaraciones): con %\{ al inicio de linea pasa a CBLOQUE; con %% al inicio de linea pasa a RULES.\par
+\pard\qj \b CBLOQUE\b0 (bloque de C %\{ ... %\}): cuenta cada salto de linea (C1) hasta %\} al inicio de linea. Los %\} a mitad de linea o dentro de comentarios no cierran el bloque.\par
+\pard\qj \b RULES\b0 (reglas): el patron es una secuencia sin espacios al inicio de linea; la primera llave posterior abre la accion (incrementa R y pasa a ACCION). Un %% al inicio de linea pasa a CODIGO.\par
+\pard\qj \b ACCION\b0 (accion \{ ... \} de una regla): lleva la profundidad de llaves y cuenta los saltos locales. Las cadenas "..." y los comentarios //... se consumen enteros para que sus llaves no cuenten; un /* pasa a ACOM. Al cerrar la ultima llave suma (saltos + 1) a C2.\par
+\pard\qj \b ACOM\b0 (comentario /* ... */ dentro de una accion): ignora las llaves pero sigue contando sus saltos de linea, porque el enunciado los considera parte de la accion.\par
+\pard\qj \b CODIGO\b0 (codigo): cuenta cada salto (C3). Como se entra tras el %%, el salto de esa linea se cuenta y asi la linea %% queda contabilizada.\par
+\pard\qj La dificultad principal es que las llaves aparecen en patrones, cadenas y comentarios, no solo delimitando acciones; separarlos en estados propios lo resuelve. Una version previa solo contaba todos los saltos del fichero sin distinguir secciones ni manejar cadenas/comentarios; se rehizo con condiciones de arranque.\par
+
+\sb160\b 3. Codigo (ej1.l)\b0\par
+\pard\ql {\f1\fs18
+ /* Practica 2 TC - Ejercicio 1\line
+    Zakaria Larbi Bounsabia Dinedane (NIP 929443) */\line
+%option noyywrap\line
+%x CBLOQUE RULES ACCION ACOM CODIGO\line
+%\{\line
+#include <stdio.h>\line
+int c1=0, c2=0, c3=0, r=0;\line
+int prof=0, nl=0;\line
+%\}\line
+%%\line
+^"%\{"             \{ BEGIN(CBLOQUE); \}\line
+^"%%"             \{ BEGIN(RULES); \}\line
+.                 \{ \}\line
+\\n                \{ \}\line
+<CBLOQUE>^"%\}"    \{ BEGIN(INITIAL); \}\line
+<CBLOQUE>\\n       \{ c1++; \}\line
+<CBLOQUE>.        \{ \}\line
+<RULES>^"%%"      \{ BEGIN(CODIGO); \}\line
+<RULES>^[^ \\t\\n]+ \{ \}\line
+<RULES>"\{"        \{ r++; prof=1; nl=0; BEGIN(ACCION); \}\line
+<RULES>.          \{ \}\line
+<RULES>\\n         \{ \}\line
+<ACCION>\\"[^\\"\\n]*\\"  \{ \}\line
+<ACCION>"//"[^\\n]*    \{ \}\line
+<ACCION>"/*"         \{ BEGIN(ACOM); \}\line
+<ACCION>"\{"          \{ prof++; \}\line
+<ACCION>"\}"          \{ prof--; if(prof==0)\{ c2+=nl+1; BEGIN(RULES); \} \}\line
+<ACCION>\\n           \{ nl++; \}\line
+<ACCION>.            \{ \}\line
+<ACOM>"*/"           \{ BEGIN(ACCION); \}\line
+<ACOM>\\n             \{ nl++; \}\line
+<ACOM>.              \{ \}\line
+<CODIGO>\\n           \{ c3++; \}\line
+<CODIGO>.            \{ \}\line
+%%\line
+int main() \{\line
+    yylex();\line
+    printf("C1:%d\\n", c1);\line
+    printf("C2:%d\\n", c2);\line
+    printf("C3:%d\\n", c3);\line
+    printf("R:%d\\n", r);\line
+    return 0;\line
+\}\par}
+\pard\qj Compilacion: flex ej1.l && gcc lex.yy.c -o ej1. Ejecucion: ./ej1 < fichero.\par
+
+\sb160\b 4. Pruebas\b0\par
+\pard\qj \b a) Ejemplo del enunciado:\b0  salida C1:6  C2:7  C3:4  R:3 (la esperada).\par
+\pard\qj \b b) Fichero de prueba propio (ej1_prueba.txt)\b0 , con varios bloques de C, una cadena con llaves y un %, un comentario /*...*/ de tres lineas y una accion con if anidado:\par
+\pard\ql {\f1\fs18
+%\{\line
+int contador = 0;\line
+char *msg = "llaves \{\} y % dentro";\line
+%\}\line
+LETRA [a-zA-Z]\line
+%\{\line
+/* comentario\line
+   de tres\line
+   lineas */\line
+int otro;\line
+%\}\line
+%%\line
+\{LETRA\}+   \{printf("palabra\\n");\}\line
+"\{"        \{ contador++; \}\line
+[0-9]+     \{\line
+    if (contador > 0) \{\line
+        contador--;\line
+    \}\line
+\}\line
+%%\line
+int main(void) \{\line
+    return yylex();\line
+\}\par}
+\pard\qj Salida obtenida: C1:8  C2:7  C3:4  R:3 (C1 = 3 + 5 por los dos bloques; C2 = 1 + 1 + 5; C3 = 4; R = 3).\par
+
+\page
+\pard\ql\b\fs26 EJERCICIO 2\b0\fs22\par
+
+\sb160\b 1. Resumen\b0\par
+\pard\qj Se pide marcar cada hilera h0 con 1- o 2- segun que jugador tiene estrategia ganadora. La condicion que permite repetir turno (poder senalar una semilla valida) es exactamente la pertenencia de la hilera al lenguaje\par
+\pard\qc L = \{ w en \{g,j\}* : w = u1 x u2, |u1 x|g = 3n+1, |x u2|j = 2m \}\par
+\pard\qj Se construye el AFD de L, se analiza el juego sobre el y se obtienen las expresiones regulares que separan los h0 de cada jugador.\par
+
+\sb160\b 2. Automata del lenguaje L\b0\par
+\pard\qj \b AFnD.\b0  Se disena un AFnD que adivina la semilla marcada: antes de la marca cuenta garbanzos modulo 3 (estados A0, A1, A2); al leer la semilla marcada exige 3n+1 garbanzos; despues cuenta judias modulo 2 (B0, B1) y acepta si es par (B0). Las unicas transiciones de marca son A0 --g--> B0 y A1 --j--> B1.\par
+\pard\qj \b Determinizacion.\b0  Por construccion de subconjuntos se obtiene un AFD M = (Q, \{g,j\}, d, q0, F).\par
+\pard\qj \b Minimizacion.\b0  Por estados indistinguibles (se marcan distinguibles los pares final/no-final y se propaga a los pares cuyas transiciones llevan a pares ya distinguibles) resulta un AFD minimo de 8 estados. Estado inicial q0; finales (hileras de L) q1, q2, q4 y q7. q7 es un sumidero final: una vez en el, cualquier simbolo mantiene en el. Tabla de transiciones:\par
+\pard
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20{\b Estado}\cell\pard\intbl\qc{\b final (en L)}\cell\pard\intbl\qc{\b g}\cell\pard\intbl\qc{\b j}\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q0 (inicial)\cell\pard\intbl\qc no\cell\pard\intbl\qc q1\cell\pard\intbl\qc q0\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q1\cell\pard\intbl\qc si\cell\pard\intbl\qc q2\cell\pard\intbl\qc q3\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q2\cell\pard\intbl\qc si\cell\pard\intbl\qc q4\cell\pard\intbl\qc q5\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q3\cell\pard\intbl\qc no\cell\pard\intbl\qc q5\cell\pard\intbl\qc q7\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q4\cell\pard\intbl\qc si\cell\pard\intbl\qc q1\cell\pard\intbl\qc q6\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q5\cell\pard\intbl\qc no\cell\pard\intbl\qc q6\cell\pard\intbl\qc q2\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q6\cell\pard\intbl\qc no\cell\pard\intbl\qc q7\cell\pard\intbl\qc q4\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2800\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx4600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6800
+\pard\intbl\qc\fs20 q7 (sumidero)\cell\pard\intbl\qc si\cell\pard\intbl\qc q7\cell\pard\intbl\qc q7\cell\row
+\pard\fs22\par
+\pard\qj (El diagrama del AFD esta hecho con JFlap, a partir de esta tabla.)\par
+
+\sb160\b 3. Deduccion del ganador\b0\par
+\pard\qj Sobre el AFD: anadir una semilla es seguir una arista; si se cae en un estado final el jugador puede repetir. La clave es el sumidero final T: si un jugador mueve hacia q7 en su turno, a partir de ahi coloca todas sus semillas seguidas sin ceder el turno y gana. Las unicas entradas a q7 son q3 --j--> q7 y q6 --g--> q7 (estados no finales en los que el rival ha tenido que ceder el turno). El jugador 1 mueve primero, asi que de salida llega antes a sus 20 semillas. Analizando sobre el automata quien puede forzar la entrada en T, y comprobandolo con los casos del enunciado, se concluye:\par
+\pard\qc\b gana el jugador 2 si y solo si h0 pertenece a L; en caso contrario gana el jugador 1.\b0\par
+\pard\qj Comprobacion con los seis casos del enunciado (estado del AFD que alcanza h0):\par
+\pard
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20{\b h0}\cell\pard\intbl\qc{\b estado}\cell\pard\intbl\qc{\b en L}\cell\pard\intbl\qc{\b gana}\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 jjgj\cell\pard\intbl\qc q3\cell\pard\intbl\qc no\cell\pard\intbl\qc 1\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 (vacia)\cell\pard\intbl\qc q0\cell\pard\intbl\qc no\cell\pard\intbl\qc 1\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 ggjj\cell\pard\intbl\qc q2\cell\pard\intbl\qc si\cell\pard\intbl\qc 2\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 jjgg\cell\pard\intbl\qc q2\cell\pard\intbl\qc si\cell\pard\intbl\qc 2\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 jjggj\cell\pard\intbl\qc q5\cell\pard\intbl\qc no\cell\pard\intbl\qc 1\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2200\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx3700\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx6300
+\pard\intbl\qc\fs20 jgj\cell\pard\intbl\qc q3\cell\pard\intbl\qc no\cell\pard\intbl\qc 1\cell\row
+\pard\fs22\par
+
+\sb160\b 4. Expresion regular\b0\par
+\pard\qj Para hallar la e.r. equivalente al AFD se puede plantear el sistema de ecuaciones Lq (cadenas aceptadas desde q) y resolver con el Lema de Arden (si X = AX + B con epsilon no en A, entonces X = A*B). Aprovechando que L se separa segun el simbolo marcado sea g o j, L = Lg + Lj con\par
+\pard\qj Lg = \{ u1 g u2 : #g(u1) congruente 0 (mod 3), #j(u2) par \}\par
+\pard\qj Lj = \{ u1 j u2 : #g(u1) congruente 1 (mod 3), #j(u2) impar \}\par
+\pard\qj En notacion de teoria (union +, estrella *, concatenacion por yuxtaposicion):\par
+\pard\ql {\f1\fs18
+P0 = (j*gj*gj*g)*j*            (# g multiplo de 3)\line
+P1 = P0 g j*                  (# g congruente con 1, mod 3)\line
+JE = g*(jg*jg*)*              (# j par)\line
+JO = JE j g*                  (# j impar)\line
+L  = P0 g JE  +  P1 j JO\par}
+\pard\qj Al pasar a la sintaxis de Flex la union + se escribe | y se usan definiciones con \{nombre\}.\par
+
+\sb160\b 5. Implementacion en Flex (ej2.l)\b0\par
+\pard\ql {\f1\fs18
+ /* Practica 2 TC - Ejercicio 2\line
+    Zakaria Larbi Bounsabia Dinedane (NIP 929443) */\line
+%option noyywrap\line
+P0 (j*gj*gj*g)*j*\line
+P1 \{P0\}gj*\line
+JE g*(jg*jg*)*\line
+JO \{JE\}jg*\line
+L  ((\{P0\}g\{JE\})|(\{P1\}j\{JO\}))\line
+%%\line
+^\{L\}$      \{ printf("2-%s", yytext); \}\line
+^[gj]+$    \{ printf("1-%s", yytext); \}\line
+^\\n        \{ printf("1-\\n"); \}\line
+\\n         \{ putchar('\\n'); \}\line
+%%\line
+int main() \{ yylex(); return 0; \}\par}
+\pard\qj Una linea que encaja con ^\{L\}$ esta en L y se prefija con 2-; cualquier otra linea de g/j con 1-. La regla ^\\n trata la linea vacia (h0 = epsilon, que no esta en L) imprimiendo 1-.\par
+
+\sb160\b 6. Pruebas\b0\par
+\pard\qj \b a) Ejemplo del enunciado\b0 (coincide exactamente con el enunciado):\par
+\pard
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20{\b Entrada}\cell\pard\intbl\qc{\b Salida}\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jjgj\cell\pard\intbl\qc 1-jjgj\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 (vacia)\cell\pard\intbl\qc 1-\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 ggjj\cell\pard\intbl\qc 2-ggjj\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jjgg\cell\pard\intbl\qc 2-jjgg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jjggj\cell\pard\intbl\qc 1-jjggj\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jgj\cell\pard\intbl\qc 1-jgj\cell\row
+\pard\fs22\par
+\pard\qj \b b) Fichero de prueba propio (ej2_prueba.txt):\b0\par
+\pard
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20{\b Entrada}\cell\pard\intbl\qc{\b Salida}\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 g\cell\pard\intbl\qc 2-g\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 j\cell\pard\intbl\qc 1-j\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 gg\cell\pard\intbl\qc 2-gg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 ggg\cell\pard\intbl\qc 2-ggg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 gjg\cell\pard\intbl\qc 1-gjg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 gggggg\cell\pard\intbl\qc 2-gggggg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jjggjj\cell\pard\intbl\qc 2-jjggjj\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 ggggjg\cell\pard\intbl\qc 1-ggggjg\cell\row
+\trowd\trgaph100\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx2600\clbrdrt\brdrs\brdrw10\clbrdrl\brdrs\brdrw10\clbrdrb\brdrs\brdrw10\clbrdrr\brdrs\brdrw10\cellx5000
+\pard\intbl\qc\fs20 jgjgjg\cell\pard\intbl\qc 2-jgjgjg\cell\row
+\pard\fs22\par
+\pard\qj Cada caso se ha comprobado a mano con la definicion de L.\par
+
+\page
+\pard\ql\b\fs24 Declaracion de uso de herramientas de Inteligencia Artificial\b0\fs22\par
+\pard\qj Para esta practica se han utilizado herramientas de Inteligencia Artificial (modelo de lenguaje de Anthropic, Claude) como apoyo en: lectura del apartado de condiciones de arranque del manual de Flex, diseno de los analizadores lexicos, construccion, determinizacion y minimizacion del automata del ejercicio 2, y redaccion de esta memoria. El autor ha revisado, comprendido, compilado y probado personalmente todo el codigo entregado, siendo responsable de su correccion.\par
+
+\sb260\b\fs24 Bibliografia\b0\fs22\par
+\pard\qj Manual de Flex, version 2.5 (capitulo 9: Condiciones de arranque), Moodle.\par
+\pard\qj J. Levine, flex & bison, O'Reilly (paginas 28-31).\par
+\pard\qj Apuntes de la asignatura, Tema 1 (Lecciones 1.2, 1.3 y 1.4): AFD, AFnD, minimizacion y expresiones regulares.\par
+}

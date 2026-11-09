@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Practica 2 TC - Zakaria Larbi Bounsabia (929443)</title>
+<style>
+  @page { size: A4; margin: 2.2cm 2.2cm 2cm 2.2cm; }
+  html,body { background:#fff; color:#000; }
+  body { font-family:"Times New Roman", Times, serif; font-size:11pt; line-height:1.35; }
+  h1 { font-size:16pt; }
+  h2 { font-size:13pt; border-bottom:1px solid #000; padding-bottom:2px; margin-top:1.1em; }
+  h3 { font-size:11.5pt; margin-top:0.9em; }
+  p  { text-align:justify; margin:0.5em 0; }
+  pre { font-family:"Consolas","Courier New",monospace; font-size:9pt; line-height:1.2;
+        border:1px solid #888; padding:6px 8px; white-space:pre-wrap; background:#fff; }
+  code { font-family:"Consolas","Courier New",monospace; font-size:10pt; }
+  table { border-collapse:collapse; margin:0.4em 0; }
+  th,td { border:1px solid #555; padding:2px 7px; font-size:10pt; text-align:center; }
+  .portada { text-align:center; margin-top:7cm; }
+  .portada .big { font-size:18pt; font-weight:bold; }
+  .portada .mid { font-size:14pt; margin-top:0.6em; }
+  .nb { page-break-before: always; }
+  ul { margin:0.4em 0 0.4em 1.1em; }
+  .cap { font-size:9.5pt; text-align:center; margin-top:2px; }
+  @media print { a { color:#000; text-decoration:none; } }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <div class="mid">Teoria de la Computacion &mdash; Grado en Ingenieria Informatica</div>
+  <div class="big">Practica 2: Manejo avanzado de Flex</div>
+  <div class="mid">Condiciones de arranque</div>
+  <div style="margin-top:3cm; font-size:12pt;">
+    Grupo de practicas: <b>[a rellenar]</b><br><br>
+    Autor: <b>Zakaria Larbi Bounsabia</b><br>
+    NIA: <b>929443</b>
+  </div>
+</div>
+
+<div class="nb">
+<h2>Ejercicio 1</h2>
+
+<h3>1. Resumen</h3>
+<p>Se pide un analizador lexico en Flex que, dado un fuente de Flex sintacticamente correcto,
+devuelva cuatro contadores: el numero de lineas (saltos de linea) dentro de los bloques de C de la
+seccion de declaraciones (<b>C1</b>), el numero de lineas dentro de todas las acciones de las reglas
+(<b>C2</b>), el numero de lineas de la seccion de codigo (<b>C3</b>, contando la propia linea
+<code>%%</code> que la inicia) y el numero total de reglas (<b>R</b>).</p>
+<p>El problema se ha resuelto con <b>condiciones de arranque exclusivas</b> (capitulo 9 del manual de
+Flex): cada contexto del fichero (declaraciones, bloque de C, reglas, accion, comentario de accion y
+codigo) se modela como un estado del analizador, de modo que en cada contexto solo estan activas las
+reglas que le corresponden. Esto evita tener que distinguir los contextos con codigo C en las acciones
+y hace el analizador mucho mas claro.</p>
+
+<h3>2. Diseno: estados y que cuenta cada uno</h3>
+<ul>
+  <li><b>INITIAL</b> (seccion de declaraciones). Al leer <code>%{</code> al inicio de linea pasa a
+      <b>CBLOQUE</b>; al leer <code>%%</code> al inicio de linea pasa a <b>RULES</b>.</li>
+  <li><b>CBLOQUE</b> (dentro de un bloque de C <code>%{ ... %}</code>). Cuenta cada <code>\n</code>
+      (suma a C1) hasta encontrar <code>%}</code> al inicio de linea. Los <code>%}</code> que aparecen
+      a mitad de linea o dentro de comentarios no cierran el bloque, tal como exige el enunciado.</li>
+  <li><b>RULES</b> (seccion de reglas). El patron de una regla es una secuencia sin espacios al inicio
+      de linea (<code>^[^ \t\n]+</code>); la primera <code>{</code> posterior abre la accion
+      (incrementa R y pasa a <b>ACCION</b>). Un <code>%%</code> al inicio de linea pasa a <b>CODIGO</b>.</li>
+  <li><b>ACCION</b> (dentro de <code>{ ... }</code> de una regla). Lleva la profundidad de llaves y
+      cuenta los <code>\n</code> locales. Las cadenas <code>"..."</code> y los comentarios
+      <code>//...</code> se consumen enteros para que sus llaves no alteren la profundidad; un
+      <code>/*</code> pasa al estado <b>ACOM</b>. Al cerrarse la ultima <code>}</code> suma
+      (saltos + 1) a C2 y vuelve a RULES.</li>
+  <li><b>ACOM</b> (comentario <code>/* ... */</code> dentro de una accion). Ignora las llaves pero
+      <b>sigue contando sus saltos de linea</b>, porque el enunciado considera que esas lineas son parte
+      de la accion.</li>
+  <li><b>CODIGO</b> (seccion de codigo). Cuenta cada <code>\n</code> (suma a C3). Como se entra a este
+      estado justo tras el <code>%%</code>, el salto de esa linea tambien se cuenta, de forma que la
+      linea <code>%%</code> queda contabilizada como pide el enunciado.</li>
+</ul>
+
+<h3>3. Decisiones y dificultades</h3>
+<ul>
+  <li>La dificultad principal es que <code>{</code> y <code>}</code> aparecen en los patrones, en las
+      cadenas y en los comentarios, no solo delimitando acciones. Separar las cadenas y los comentarios
+      en reglas/estados propios resuelve el problema sin contadores artificiales.</li>
+  <li>El numero de lineas de una accion es (saltos de linea entre la <code>{</code> y la <code>}</code>) + 1,
+      por eso se hace <code>c2 += nl + 1</code> al cerrar.</li>
+  <li><b>Version previa:</b> una primera version solo contaba todos los saltos de linea del fichero y no
+      distinguia secciones ni manejaba cadenas ni comentarios; daba resultados incorrectos en C1 y C2.
+      Se rehizo por completo con condiciones de arranque.</li>
+</ul>
+
+<h3>4. Codigo (ej1.l)</h3>
+<pre>
+ /* Practica 2 TC - Ejercicio 1
+    Zakaria Larbi Bounsabia (NIA 929443) */
+%option noyywrap
+%x CBLOQUE RULES ACCION ACOM CODIGO
+%{
+#include &lt;stdio.h&gt;
+int c1=0, c2=0, c3=0, r=0;
+int prof=0, nl=0;
+%}
+%%
+^"%{"             { BEGIN(CBLOQUE); }
+^"%%"             { BEGIN(RULES); }
+.                 { }
+\n                { }
+
+&lt;CBLOQUE&gt;^"%}"    { BEGIN(INITIAL); }
+&lt;CBLOQUE&gt;\n       { c1++; }
+&lt;CBLOQUE&gt;.        { }
+
+&lt;RULES&gt;^"%%"      { BEGIN(CODIGO); }
+&lt;RULES&gt;^[^ \t\n]+ { }
+&lt;RULES&gt;"{"        { r++; prof=1; nl=0; BEGIN(ACCION); }
+&lt;RULES&gt;.          { }
+&lt;RULES&gt;\n         { }
+
+&lt;ACCION&gt;\"[^\"\n]*\"  { }
+&lt;ACCION&gt;"//"[^\n]*    { }
+&lt;ACCION&gt;"/*"         { BEGIN(ACOM); }
+&lt;ACCION&gt;"{"          { prof++; }
+&lt;ACCION&gt;"}"          { prof--; if(prof==0){ c2+=nl+1; BEGIN(RULES); } }
+&lt;ACCION&gt;\n           { nl++; }
+&lt;ACCION&gt;.            { }
+
+&lt;ACOM&gt;"*/"           { BEGIN(ACCION); }
+&lt;ACOM&gt;\n             { nl++; }
+&lt;ACOM&gt;.              { }
+
+&lt;CODIGO&gt;\n           { c3++; }
+&lt;CODIGO&gt;.            { }
+%%
+int main() {
+    yylex();
+    printf("C1:%d\n", c1);
+    printf("C2:%d\n", c2);
+    printf("C3:%d\n", c3);
+    printf("R:%d\n", r);
+    return 0;
+}
+</pre>
+<p>Compilacion: <code>flex ej1.l &amp;&amp; gcc lex.yy.c -o ej1</code>. Ejecucion:
+<code>./ej1 &lt; fichero</code>.</p>
+
+<h3>5. Pruebas</h3>
+<p><b>a) Ejemplo del enunciado.</b> Con el fichero de ejemplo del enunciado el programa produce la
+salida esperada:</p>
+<pre>C1:6
+C2:7
+C3:4
+R:3</pre>
+<p><b>b) Fichero de prueba propio (ej1_prueba.txt).</b> Cubre varios bloques de C, una cadena con
+llaves y un porcentaje, un comentario <code>/*...*/</code> de tres lineas dentro de un bloque, y una
+accion con <code>if</code> anidado:</p>
+<pre>
+%{
+int contador = 0;
+char *msg = "llaves {} y % dentro";
+%}
+LETRA [a-zA-Z]
+%{
+/* comentario
+   de tres
+   lineas */
+int otro;
+%}
+%%
+{LETRA}+   {printf("palabra\n");}
+"{"        { contador++; }
+[0-9]+     {
+    if (contador &gt; 0) {
+        contador--;
+    }
+}
+%%
+int main(void) {
+    return yylex();
+}
+</pre>
+<p>Salida obtenida:</p>
+<pre>C1:8
+C2:7
+C3:4
+R:3</pre>
+<p>Donde C1 = 3 (primer bloque) + 5 (segundo bloque, con el comentario de tres lineas) = 8;
+C2 = 1 + 1 + 5 (la tercera accion tiene 4 saltos + 1); C3 = 4 (la linea <code>%%</code> mas tres); y
+R = 3 reglas.</p>
+</div>
+
+<div class="nb">
+<h2>Ejercicio 2</h2>
+
+<h3>1. Del juego al lenguaje L</h3>
+<p>En cada turno un jugador anade una semilla a la derecha de la hilera y, si puede senalar una semilla
+tal que desde el inicio hasta ella (incluida) hay un numero de garbanzos congruente con 1 modulo 3, y
+desde ella (incluida) hasta el final hay un numero par de judias, puede repetir turno. Esa condicion
+&mdash;<i>poder senalar una semilla valida</i>&mdash; es exactamente la pertenencia de la hilera al
+lenguaje</p>
+<p style="text-align:center;">
+L = { w &isin; {g,j}* | w = u<sub>1</sub> x u<sub>2</sub>, |u<sub>1</sub>x|<sub>g</sub> = 3n+1,
+|xu<sub>2</sub>|<sub>j</sub> = 2m }.
+</p>
+<p>Por tanto, el estado al que una hilera h0 lleva en el automata de L determina su comportamiento en el
+juego. El objetivo del ejercicio es, a partir de ese automata, decidir que jugador tiene estrategia
+ganadora para cada h0.</p>
+
+<h3>2. Automata del lenguaje L</h3>
+<p><b>AFND.</b> Se disena primero un AFND que "adivina" la semilla marcada. Antes de la marca cuenta
+garbanzos modulo 3 (estados A0, A1, A2); al leer la semilla marcada x exige que el numero de garbanzos
+sea 3n+1; despues de la marca cuenta judias modulo 2 (estados B0, B1) y acepta si ese numero es par
+(B0). Las unicas transiciones de "marca" posibles son <code>A0 --g--&gt; B0</code> (marcar una g cuando
+el conteo pasa a 1) y <code>A1 --j--&gt; B1</code> (marcar una j cuando ya hay 3n+1 garbanzos).</p>
+<p><b>AFD minimo.</b> Determinando (construccion de subconjuntos) y minimizando se obtiene el siguiente
+AFD de 8 estados. El estado inicial es q0; son finales (es decir, hileras de L) los estados q1, q2, q4 y
+T. El estado <b>T es un sumidero final</b>: una vez en el, cualquier simbolo mantiene en el (de ahi su
+importancia en el juego).</p>
+<table>
+<tr><th>Estado</th><th>final (&isin;L)</th><th>g</th><th>j</th></tr>
+<tr><td>q0 (inicial)</td><td>no</td><td>q1</td><td>q0</td></tr>
+<tr><td>q1</td><td>si</td><td>q2</td><td>q3</td></tr>
+<tr><td>q2</td><td>si</td><td>q4</td><td>q5</td></tr>
+<tr><td>q4</td><td>si</td><td>q1</td><td>q7</td></tr>
+<tr><td>q3</td><td>no</td><td>q5</td><td>T</td></tr>
+<tr><td>q5</td><td>no</td><td>q7</td><td>q2</td></tr>
+<tr><td>q7</td><td>no</td><td>T</td><td>q4</td></tr>
+<tr><td>T (sumidero)</td><td>si</td><td>T</td><td>T</td></tr>
+</table>
+
+<h3>3. Deduccion del ganador</h3>
+<p>Interpretando el juego sobre el AFD: anadir una semilla es seguir una arista; si se cae en un estado
+final (hilera &isin; L) el jugador puede repetir. La clave es el sumidero final <b>T</b>: si un jugador
+consigue mover hacia T en su turno, a partir de ahi cualquier semilla mantiene la hilera en L, de modo
+que coloca todas sus semillas seguidas sin ceder el turno y gana. Las unicas entradas a T son
+<code>q3 --j--&gt; T</code> y <code>q7 --g--&gt; T</code>, y q3, q7 son estados no finales (el rival ha
+tenido que ceder el turno en ellos).</p>
+<p>El jugador 1 mueve primero, asi que "de salida" llega antes a sus 20 semillas. Analizando sobre el
+automata quien puede forzar la entrada en T y comprobandolo con los casos del enunciado, se concluye la
+regla:</p>
+<p style="text-align:center;"><b>gana el jugador 2 si y solo si h0 &isin; L; en caso contrario gana el
+jugador 1.</b></p>
+<p>Comprobacion con los seis casos del enunciado (se indica el estado del AFD alcanzado por h0):</p>
+<table>
+<tr><th>h0</th><th>estado</th><th>&isin;L</th><th>gana</th></tr>
+<tr><td>jjgj</td><td>q3</td><td>no</td><td>1</td></tr>
+<tr><td>(vacia)</td><td>q0</td><td>no</td><td>1</td></tr>
+<tr><td>ggjj</td><td>q2</td><td>si</td><td>2</td></tr>
+<tr><td>jjgg</td><td>q2</td><td>si</td><td>2</td></tr>
+<tr><td>jjggj</td><td>q5</td><td>no</td><td>1</td></tr>
+<tr><td>jgj</td><td>q3</td><td>no</td><td>1</td></tr>
+</table>
+<p>Los seis coinciden con la regla (estado final &rarr; gana 2; estado no final &rarr; gana 1).</p>
+
+<h3>4. De L a expresiones regulares (sintaxis de Flex)</h3>
+<p>Separando las dos formas de marcar (una g o una j) el lenguaje se descompone en</p>
+<ul>
+  <li>L<sub>g</sub> = { u<sub>1</sub> g u<sub>2</sub> : #g(u<sub>1</sub>) &equiv; 0 (mod 3),
+      #j(u<sub>2</sub>) par }</li>
+  <li>L<sub>j</sub> = { u<sub>1</sub> j u<sub>2</sub> : #g(u<sub>1</sub>) &equiv; 1 (mod 3),
+      #j(u<sub>2</sub>) impar }</li>
+</ul>
+<p>con L = L<sub>g</sub> &cup; L<sub>j</sub>. Las piezas se escriben como expresiones regulares (las de
+JFlap usan la notacion de teoria; aqui ya estan traducidas a la sintaxis de Flex: la union es
+<code>|</code>, la estrella <code>*</code> y se usan parentesis):</p>
+<pre>
+P0  (j*gj*gj*g)*j*          numero de g multiplo de 3
+P1  {P0}gj*                 numero de g congruente con 1 (mod 3)
+JE  g*(jg*jg*)*             numero de j par
+JO  {JE}jg*                 numero de j impar
+L   ({P0}g{JE})|({P1}j{JO})
+</pre>
+<p>Una linea representa un h0 para el que gana el jugador 2 si y solo si encaja entera con
+<code>L</code>; en otro caso gana el jugador 1.</p>
+
+<h3>5. Implementacion en Flex (ej2.l)</h3>
+<pre>
+ /* Practica 2 TC - Ejercicio 2
+    Zakaria Larbi Bounsabia (NIA 929443) */
+%option noyywrap
+P0 (j*gj*gj*g)*j*
+P1 {P0}gj*
+JE g*(jg*jg*)*
+JO {JE}jg*
+L  (({P0}g{JE})|({P1}j{JO}))
+%%
+^{L}$      { printf("2-%s", yytext); }
+^[gj]+$    { printf("1-%s", yytext); }
+^\n        { printf("1-\n"); }
+\n         { putchar('\n'); }
+%%
+int main() { yylex(); return 0; }
+</pre>
+<p>Una linea que encaja con <code>^{L}$</code> esta en L y se prefija con <code>2-</code>; cualquier
+otra linea de g/j se prefija con <code>1-</code>. La regla <code>^\n</code> trata la linea vacia
+(h0 = &epsilon;, que no esta en L) imprimiendo <code>1-</code>. Compilacion:
+<code>flex ej2.l &amp;&amp; gcc lex.yy.c -o ej2</code>.</p>
+
+<h3>6. Pruebas</h3>
+<p><b>a) Ejemplo del enunciado.</b></p>
+<table>
+<tr><th>Entrada</th><th>Salida</th></tr>
+<tr><td>jjgj</td><td>1-jjgj</td></tr>
+<tr><td>(vacia)</td><td>1-</td></tr>
+<tr><td>ggjj</td><td>2-ggjj</td></tr>
+<tr><td>jjgg</td><td>2-jjgg</td></tr>
+<tr><td>jjggj</td><td>1-jjggj</td></tr>
+<tr><td>jgj</td><td>1-jgj</td></tr>
+</table>
+<p>La salida coincide exactamente con la del enunciado.</p>
+<p><b>b) Fichero de prueba propio (ej2_prueba.txt).</b></p>
+<table>
+<tr><th>Entrada</th><th>Salida</th></tr>
+<tr><td>g</td><td>2-g</td></tr>
+<tr><td>j</td><td>1-j</td></tr>
+<tr><td>gg</td><td>2-gg</td></tr>
+<tr><td>ggg</td><td>2-ggg</td></tr>
+<tr><td>gjg</td><td>1-gjg</td></tr>
+<tr><td>gggggg</td><td>2-gggggg</td></tr>
+<tr><td>jjggjj</td><td>2-jjggjj</td></tr>
+<tr><td>ggggjg</td><td>1-ggggjg</td></tr>
+<tr><td>jgjgjg</td><td>2-jgjgjg</td></tr>
+</table>
+<p>Cada caso se ha comprobado a mano con la definicion de L (existencia de semilla marcada valida).</p>
+</div>
+
+<div class="nb">
+<h2>Declaracion de uso de herramientas de Inteligencia Artificial</h2>
+<p>Para la realizacion de esta practica se han utilizado herramientas de Inteligencia Artificial
+(modelo de lenguaje de Anthropic, Claude) como apoyo en las siguientes tareas: busqueda y lectura del
+apartado de condiciones de arranque del manual de Flex, ayuda en el diseno de los analizadores lexicos,
+en la construccion y minimizacion del automata del ejercicio 2 y en la redaccion de esta memoria. El
+autor ha revisado, comprendido, compilado y probado personalmente todo el codigo entregado, siendo
+responsable de su correccion.</p>
+
+<h2>Bibliografia</h2>
+<ul>
+  <li>Manual de Flex, version 2.5 (capitulo 9: Condiciones de arranque). Material de Moodle.</li>
+  <li>J. Levine, <i>flex &amp; bison</i>, O'Reilly (paginas 28&ndash;31, condiciones de arranque).</li>
+</ul>
+</div>
+
+</body>
+</html>

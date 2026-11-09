@@ -1,0 +1,23 @@
+%{
+int contador = 0;
+char *msg = "llaves {} y % dentro";
+%}
+LETRA [a-zA-Z]
+%{
+/* comentario
+   de tres
+   lineas */
+int otro;
+%}
+%%
+{LETRA}+   {printf("palabra\n");}
+"{"        { contador++; }
+[0-9]+     {
+    if (contador > 0) {
+        contador--;
+    }
+}
+%%
+int main(void) {
+    return yylex();
+}
