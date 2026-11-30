@@ -4,8 +4,8 @@
 set -u
 cd "$(dirname "$0")"
 desde="${1:-0}"; hasta="${2:-50}"
-echo "Compilando (anuncio.cpp fecha.cpp practica4.cpp)..."
-g++ -std=c++11 anuncio.cpp fecha.cpp practica4.cpp -o practica4 || { echo "ERROR DE COMPILACION"; exit 1; }
+echo "Compilando con 'g++ -std=c++11 *.cpp' (como el corrector)..."
+g++ -std=c++11 *.cpp -o practica4 || { echo "ERROR DE COMPILACION"; exit 1; }
 echo "Compila OK."
 ok=0; ko=0; fallos=""
 for num in $(seq "$desde" "$hasta"); do
