@@ -1,0 +1,223 @@
+A
+ID12
+Sofa tres plazas
+Casi nuevo poco uso
+En venta
+2026-12-31
+2025-06-15
+B
+ID40
+A
+A
+Sofa tres plazas
+Regalo incluido
+en venta
+2026-09-01
+2026-10-01
+C
+ID05
+Silla paseo bebe
+Con algun detalle menor
+Compra
+2026-12-31
+2023-11-20
+B
+id00
+EC
+Hogar
+LT
+BC
+en venta
+LO
+2026-02-14
+A
+ID07
+Mesa grande roble
+Entrega en mano
+Intercambio
+2026-06-11
+2023-11-20
+A
+ID20
+Sofa tres plazas
+Entrega en mano
+Compra
+2026-10-01
+2026-09-20
+A
+ID100
+Libro usado
+Regalo incluido
+en venta
+2024-01-01
+2026-02-14
+LO
+2026-06-11
+EC
+Hogar
+BC
+Regalo
+LT
+P
+2024-01-01
+A
+ID40
+Bici de montana
+Varias unidades
+En venta
+2026-10-10
+2026-09-20
+C
+ID20
+Libro usado
+Casi nuevo poco uso
+en venta
+2026-09-20
+2026-03-05
+A
+ID10
+Libro usado
+Varias unidades
+Hogar
+2026-09-01
+2027-01-01
+A
+AA
+Bici de montana
+Casi nuevo poco uso
+Regalo
+2026-12-31
+2026-12-31
+C
+A
+Maleta cabina
+Entrega en mano
+En venta
+2026-12-31
+2026-09-01
+C
+id00
+Mesa grande roble
+Varias unidades
+En venta
+2026-10-01
+2026-09-01
+BC
+Hogar
+BC
+Hogar
+A
+ID30
+Movil segunda mano
+Buen estado general
+En venta
+2026-09-01
+2026-02-14
+C
+ID07
+Movil segunda mano
+Buen estado general
+Hogar
+2027-01-01
+2026-06-11
+BC
+Regalo
+E
+ID02
+LC
+en venta
+LT
+EC
+En venta
+LC
+En venta
+B
+ID02
+A
+ID100
+Bici de montana
+Casi nuevo poco uso
+En venta
+2023-11-20
+2026-09-20
+P
+2026-10-10
+C
+id00
+Libro usado
+Varias unidades
+En venta
+2026-10-01
+2026-12-31
+A
+ZZ
+Sofa tres plazas
+Casi nuevo poco uso
+Intercambio
+2024-01-01
+2026-02-14
+O
+id00
+O
+ID10
+A
+ID07
+Maleta cabina
+Entrega en mano
+en venta
+2026-10-10
+2026-02-14
+LT
+LO
+2026-10-01
+A
+id00
+Libro usado
+Buen estado general
+Intercambio
+2024-01-01
+2026-09-20
+A
+ID12
+Maleta cabina
+Casi nuevo poco uso
+Compra
+2024-01-01
+2026-09-01
+A
+ID02
+Silla paseo bebe
+Regalo incluido
+Regalo
+2025-06-15
+2026-06-11
+E
+id00
+P
+2026-06-11
+EC
+En venta
+C
+A
+Movil segunda mano
+Regalo incluido
+Ocio
+2026-09-20
+2026-02-14
+BC
+en venta
+B
+ID01
+LC
+Regalo
+P
+2026-12-31
+A
+ID01
+Movil segunda mano
+Precio negociable
+Ocio
+2026-10-10
+2026-02-14
+E
+ID12

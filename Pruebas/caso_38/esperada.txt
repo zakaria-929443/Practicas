@@ -1,0 +1,111 @@
+NO LOCALIZADO: ID20
+NO ELIMINADOS: Hogar
+INTRODUCIDO: ID20:::Sofa tres plazas:::Ocio:::Casi nuevo poco uso:::2026-10-01:::2026-06-11
+NO CAMBIADO: ID05
+INTRODUCIDO: id00:::Maleta cabina:::En venta:::Buen estado general:::2027-01-01:::2026-09-01
+-----LISTADO: 2
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-01) --- Casi nuevo poco uso --- (2026-06-11)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+INTRODUCIDO: ID30:::Maleta cabina:::Compra:::Buen estado general:::2026-06-11:::2026-12-31
+ANTERIORES A: 2026-10-01 --- ID30 --- 
+INTRODUCIDO: A:::Libro usado:::Hogar:::Entrega en mano:::2026-10-10:::2024-01-01
+CATEGORIA CONOCIDA: En venta
+NO CAMBIADO: ID100
+-----LISTADO: 4
+[ A -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Entrega en mano --- (2024-01-01)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-01) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID30 -de-> Compra ;;; Maleta cabina ] (2026-06-11) --- Buen estado general --- (2026-12-31)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 4
+[ A -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Entrega en mano --- (2024-01-01)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-01) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID30 -de-> Compra ;;; Maleta cabina ] (2026-06-11) --- Buen estado general --- (2026-12-31)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+ANTERIORES A: 2026-10-01 --- ID30 --- 
+NO INTRODUCIDO: ID30:::Movil segunda mano:::En venta:::Casi nuevo poco uso:::2023-11-20:::2027-01-01
+NO LOCALIZADO: ID02
+NO CAMBIADO: ID00
+INTRODUCIDO: ID2:::Libro usado:::en venta:::Con algun detalle menor:::2024-01-01:::2023-11-20
+CATEGORIA CONOCIDA: en venta
+NO LOCALIZADO: ID02
+NO BORRADO: ZZ
+NO LOCALIZADO: AA
+-----LISTADO: 5
+[ A -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Entrega en mano --- (2024-01-01)
+[ ID2 -de-> en venta ;;; Libro usado ] (2024-01-01) --- Con algun detalle menor --- (2023-11-20)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-01) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID30 -de-> Compra ;;; Maleta cabina ] (2026-06-11) --- Buen estado general --- (2026-12-31)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+INTRODUCIDO: AA:::Mesa grande roble:::Intercambio:::Precio negociable:::2026-10-10:::2023-11-20
+NO CAMBIADO: ID00
+DE CATEGORIA: En venta --- id00 --- 
+PURGADOS: 2026-09-20
+NO CAMBIADO: ZZ
+ELIMINADOS: Ocio
+INTRODUCIDO: ID00:::Libro usado:::Compra:::Regalo incluido:::2026-02-14:::2026-02-14
+-----LISTADO: 4
+[ A -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Entrega en mano --- (2024-01-01)
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID00 -de-> Compra ;;; Libro usado ] (2026-02-14) --- Regalo incluido --- (2026-02-14)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 4
+[ A -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Entrega en mano --- (2024-01-01)
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID00 -de-> Compra ;;; Libro usado ] (2026-02-14) --- Regalo incluido --- (2026-02-14)
+[ id00 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-09-01)
+-----
+NO CAMBIADO: ID02
+NO CAMBIADO: ID2
+PURGADOS: 2026-09-01
+CATEGORIA DESCONOCIDA: Regalo
+CAMBIADO: A:::Maleta cabina:::Compra:::Entrega en mano:::2026-10-01:::2026-12-31
+NO PURGADOS: 2026-06-11
+DE CATEGORIA: en venta ---  --- 
+ELIMINADOS: Compra
+NO LOCALIZADO: ID07
+NO LOCALIZADO: ID07
+INTRODUCIDO: ID10:::Libro usado:::Ocio:::Con algun detalle menor:::2026-09-01:::2026-03-05
+NO CAMBIADO: ID05
+CATEGORIA CONOCIDA: Ocio
+BORRADO: id00
+NO CAMBIADO: ID40
+-----LISTADO: 2
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID10 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Con algun detalle menor --- (2026-03-05)
+-----
+-----LISTADO: 2
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID10 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Con algun detalle menor --- (2026-03-05)
+-----
+INTRODUCIDO: id00:::Sofa tres plazas:::Ocio:::Entrega en mano:::2025-06-15:::2024-01-01
+DE CATEGORIA: Hogar ---  --- 
+-----LISTADO: 3
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID10 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Con algun detalle menor --- (2026-03-05)
+[ id00 -de-> Ocio ;;; Sofa tres plazas ] (2025-06-15) --- Entrega en mano --- (2024-01-01)
+-----
+NO BORRADO: ZZ
+ANTERIORES A: 2026-06-11 --- id00 --- 
+INTRODUCIDO: ID05:::Movil segunda mano:::Ocio:::Varias unidades:::2026-09-20:::2026-09-01
+-----LISTADO: 4
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID05 -de-> Ocio ;;; Movil segunda mano ] (2026-09-20) --- Varias unidades --- (2026-09-01)
+[ ID10 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Con algun detalle menor --- (2026-03-05)
+[ id00 -de-> Ocio ;;; Sofa tres plazas ] (2025-06-15) --- Entrega en mano --- (2024-01-01)
+-----
+-----LISTADO: 4
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-10-10) --- Precio negociable --- (2023-11-20)
+[ ID05 -de-> Ocio ;;; Movil segunda mano ] (2026-09-20) --- Varias unidades --- (2026-09-01)
+[ ID10 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Con algun detalle menor --- (2026-03-05)
+[ id00 -de-> Ocio ;;; Sofa tres plazas ] (2025-06-15) --- Entrega en mano --- (2024-01-01)
+-----
+NO BORRADO: ID20
+INTRODUCIDO: ID30:::Mesa grande roble:::En venta:::Entrega en mano:::2026-10-10:::2026-09-20
+EXISTENTE: ID05
+CATEGORIA CONOCIDA: Ocio
+DE CATEGORIA: en venta ---  --- 

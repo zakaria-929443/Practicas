@@ -1,0 +1,87 @@
+DESCONOCIDO: ID20
+-----LISTADO: 0
+-----
+DE CATEGORIA: Ocio ---  --- 
+INTRODUCIDO: ID10:::Mesa grande roble:::Compra:::Buen estado general:::2026-12-31:::2026-03-05
+-----LISTADO: 1
+[ ID10 -de-> Compra ;;; Mesa grande roble ] (2026-12-31) --- Buen estado general --- (2026-03-05)
+-----
+DE CATEGORIA: Regalo ---  --- 
+NO ELIMINADOS: Ocio
+-----LISTADO: 1
+[ ID10 -de-> Compra ;;; Mesa grande roble ] (2026-12-31) --- Buen estado general --- (2026-03-05)
+-----
+ANTERIORES A: 2023-11-20 ---  --- 
+NO CAMBIADO: ID12
+NO PURGADOS: 2026-02-14
+-----LISTADO: 1
+[ ID10 -de-> Compra ;;; Mesa grande roble ] (2026-12-31) --- Buen estado general --- (2026-03-05)
+-----
+NO CAMBIADO: ID05
+NO PURGADOS: 2026-12-31
+INTRODUCIDO: A:::Mesa grande roble:::En venta:::Precio negociable:::2026-10-01:::2025-06-15
+-----LISTADO: 2
+[ A -de-> En venta ;;; Mesa grande roble ] (2026-10-01) --- Precio negociable --- (2025-06-15)
+[ ID10 -de-> Compra ;;; Mesa grande roble ] (2026-12-31) --- Buen estado general --- (2026-03-05)
+-----
+NO CAMBIADO: ID100
+CAMBIADO: ID10:::Movil segunda mano:::Compra:::Con algun detalle menor:::2024-01-01:::2024-01-01
+NO ELIMINADOS: Regalo
+NO CAMBIADO: ID20
+INTRODUCIDO: ID2:::Silla paseo bebe:::Hogar:::Regalo incluido:::2025-06-15:::2026-09-20
+ANTERIORES A: 2026-10-01 --- ID2:::ID10 --- 
+INTRODUCIDO: ID30:::Maleta cabina:::Compra:::Buen estado general:::2024-01-01:::2024-01-01
+INTRODUCIDO: ID01:::Sofa tres plazas:::Compra:::Precio negociable:::2026-02-14:::2026-10-01
+INTRODUCIDO: ID07:::Silla paseo bebe:::Intercambio:::Varias unidades:::2026-09-20:::2026-03-05
+NO INTRODUCIDO: ID07:::Movil segunda mano:::Ocio:::Precio negociable:::2023-11-20:::2026-03-05
+NO INTRODUCIDO: ID07:::Maleta cabina:::en venta:::Con algun detalle menor:::2026-12-31:::2023-11-20
+-----LISTADO: 6
+[ A -de-> En venta ;;; Mesa grande roble ] (2026-10-01) --- Precio negociable --- (2025-06-15)
+[ ID01 -de-> Compra ;;; Sofa tres plazas ] (2026-02-14) --- Precio negociable --- (2026-10-01)
+[ ID07 -de-> Intercambio ;;; Silla paseo bebe ] (2026-09-20) --- Varias unidades --- (2026-03-05)
+[ ID10 -de-> Compra ;;; Movil segunda mano ] (2024-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID2 -de-> Hogar ;;; Silla paseo bebe ] (2025-06-15) --- Regalo incluido --- (2026-09-20)
+[ ID30 -de-> Compra ;;; Maleta cabina ] (2024-01-01) --- Buen estado general --- (2024-01-01)
+-----
+DESCONOCIDO: id00
+INTRODUCIDO: ID12:::Silla paseo bebe:::Hogar:::Con algun detalle menor:::2027-01-01:::2024-01-01
+CATEGORIA DESCONOCIDA: Ocio
+BORRADO: ID07
+NO ELIMINADOS: Ocio
+NO BORRADO: ZZ
+INTRODUCIDO: ZZ:::Silla paseo bebe:::Compra:::Casi nuevo poco uso:::2026-06-11:::2026-12-31
+NO BORRADO: ID02
+INTRODUCIDO: ID100:::Maleta cabina:::Intercambio:::Con algun detalle menor:::2026-03-05:::2024-01-01
+PURGADOS: 2026-03-05
+ANTERIORES A: 2026-06-11 --- ID100 --- 
+DE CATEGORIA: Hogar --- ID12 --- 
+DE CATEGORIA: Ocio ---  --- 
+INTRODUCIDO: ID40:::Maleta cabina:::Ocio:::Entrega en mano:::2026-10-01:::2026-03-05
+NO PURGADOS: 2024-01-01
+INTRODUCIDO: ID20:::Silla paseo bebe:::Intercambio:::Regalo incluido:::2026-09-01:::2026-12-31
+ANTERIORES A: 2026-12-31 --- ID100:::ID20:::ID40:::ZZ:::A --- 
+NO INTRODUCIDO: ID20:::Libro usado:::Hogar:::Regalo incluido:::2026-09-20:::2026-09-01
+PURGADOS: 2026-10-01
+ANTERIORES A: 2026-10-10 --- ID40:::A --- 
+ANTERIORES A: 2026-12-31 --- ID40:::A --- 
+CATEGORIA DESCONOCIDA: en venta
+DE CATEGORIA: en venta ---  --- 
+INTRODUCIDO: ID00:::Silla paseo bebe:::Intercambio:::Buen estado general:::2026-09-01:::2025-06-15
+NO BORRADO: ID2
+NO CAMBIADO: ID20
+NO INTRODUCIDO: ID40:::Bici de montana:::Compra:::Casi nuevo poco uso:::2023-11-20:::2027-01-01
+DE CATEGORIA: Intercambio --- ID00 --- 
+ANTERIORES A: 2025-06-15 ---  --- 
+CATEGORIA DESCONOCIDA: Regalo
+INTRODUCIDO: ZZ:::Maleta cabina:::Regalo:::Casi nuevo poco uso:::2025-06-15:::2026-03-05
+-----LISTADO: 5
+[ A -de-> En venta ;;; Mesa grande roble ] (2026-10-01) --- Precio negociable --- (2025-06-15)
+[ ID00 -de-> Intercambio ;;; Silla paseo bebe ] (2026-09-01) --- Buen estado general --- (2025-06-15)
+[ ID12 -de-> Hogar ;;; Silla paseo bebe ] (2027-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID40 -de-> Ocio ;;; Maleta cabina ] (2026-10-01) --- Entrega en mano --- (2026-03-05)
+[ ZZ -de-> Regalo ;;; Maleta cabina ] (2025-06-15) --- Casi nuevo poco uso --- (2026-03-05)
+-----
+EXISTENTE: ID12
+NO INTRODUCIDO: ID40:::Mesa grande roble:::Compra:::Regalo incluido:::2023-11-20:::2026-09-20
+CAMBIADO: ID40:::Movil segunda mano:::en venta:::Buen estado general:::2025-06-15:::2023-11-20
+PURGADOS: 2026-06-11

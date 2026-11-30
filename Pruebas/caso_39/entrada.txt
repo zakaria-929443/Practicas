@@ -1,0 +1,246 @@
+E
+ID20
+LT
+LC
+Ocio
+A
+ID10
+Mesa grande roble
+Buen estado general
+Compra
+2026-12-31
+2026-03-05
+LT
+LC
+Regalo
+BC
+Ocio
+LT
+LO
+2023-11-20
+C
+ID12
+Movil segunda mano
+Buen estado general
+Ocio
+2025-06-15
+2026-06-11
+P
+2026-02-14
+LT
+C
+ID05
+Movil segunda mano
+Casi nuevo poco uso
+en venta
+2023-11-20
+2026-03-05
+P
+2026-12-31
+A
+A
+Mesa grande roble
+Precio negociable
+En venta
+2026-10-01
+2025-06-15
+LT
+C
+ID100
+Maleta cabina
+Varias unidades
+Hogar
+2026-03-05
+2026-10-01
+C
+ID10
+Movil segunda mano
+Con algun detalle menor
+Compra
+2024-01-01
+2024-01-01
+BC
+Regalo
+C
+ID20
+Mesa grande roble
+Varias unidades
+en venta
+2026-09-01
+2026-10-01
+A
+ID2
+Silla paseo bebe
+Regalo incluido
+Hogar
+2025-06-15
+2026-09-20
+LO
+2026-10-01
+A
+ID30
+Maleta cabina
+Buen estado general
+Compra
+2024-01-01
+2024-01-01
+A
+ID01
+Sofa tres plazas
+Precio negociable
+Compra
+2026-02-14
+2026-10-01
+A
+ID07
+Silla paseo bebe
+Varias unidades
+Intercambio
+2026-09-20
+2026-03-05
+A
+ID07
+Movil segunda mano
+Precio negociable
+Ocio
+2023-11-20
+2026-03-05
+A
+ID07
+Maleta cabina
+Con algun detalle menor
+en venta
+2026-12-31
+2023-11-20
+LT
+E
+id00
+A
+ID12
+Silla paseo bebe
+Con algun detalle menor
+Hogar
+2027-01-01
+2024-01-01
+EC
+Ocio
+B
+ID07
+BC
+Ocio
+B
+ZZ
+A
+ZZ
+Silla paseo bebe
+Casi nuevo poco uso
+Compra
+2026-06-11
+2026-12-31
+B
+ID02
+A
+ID100
+Maleta cabina
+Con algun detalle menor
+Intercambio
+2026-03-05
+2024-01-01
+P
+2026-03-05
+LO
+2026-06-11
+LC
+Hogar
+LC
+Ocio
+A
+ID40
+Maleta cabina
+Entrega en mano
+Ocio
+2026-10-01
+2026-03-05
+P
+2024-01-01
+A
+ID20
+Silla paseo bebe
+Regalo incluido
+Intercambio
+2026-09-01
+2026-12-31
+LO
+2026-12-31
+A
+ID20
+Libro usado
+Regalo incluido
+Hogar
+2026-09-20
+2026-09-01
+P
+2026-10-01
+LO
+2026-10-10
+LO
+2026-12-31
+EC
+en venta
+LC
+en venta
+A
+ID00
+Silla paseo bebe
+Buen estado general
+Intercambio
+2026-09-01
+2025-06-15
+B
+ID2
+C
+ID20
+Movil segunda mano
+Buen estado general
+Intercambio
+2026-03-05
+2023-11-20
+A
+ID40
+Bici de montana
+Casi nuevo poco uso
+Compra
+2023-11-20
+2027-01-01
+LC
+Intercambio
+LO
+2025-06-15
+EC
+Regalo
+A
+ZZ
+Maleta cabina
+Casi nuevo poco uso
+Regalo
+2025-06-15
+2026-03-05
+LT
+E
+ID12
+A
+ID40
+Mesa grande roble
+Regalo incluido
+Compra
+2023-11-20
+2026-09-20
+C
+ID40
+Movil segunda mano
+Buen estado general
+en venta
+2025-06-15
+2023-11-20
+P
+2026-06-11

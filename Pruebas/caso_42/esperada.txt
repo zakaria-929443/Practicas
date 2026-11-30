@@ -1,0 +1,93 @@
+DE CATEGORIA: Ocio ---  --- 
+ANTERIORES A: 2026-03-05 ---  --- 
+NO BORRADO: ID100
+ANTERIORES A: 2026-02-14 ---  --- 
+-----LISTADO: 0
+-----
+ANTERIORES A: 2025-06-15 ---  --- 
+NO BORRADO: ID02
+INTRODUCIDO: id00:::Movil segunda mano:::Ocio:::Precio negociable:::2026-09-20:::2026-10-01
+NO ELIMINADOS: Compra
+NO PURGADOS: 2026-03-05
+INTRODUCIDO: ID2:::Libro usado:::Intercambio:::Buen estado general:::2025-06-15:::2026-03-05
+INTRODUCIDO: ID10:::Libro usado:::en venta:::Precio negociable:::2026-06-11:::2023-11-20
+INTRODUCIDO: ZZ:::Bici de montana:::Regalo:::Con algun detalle menor:::2027-01-01:::2026-10-10
+ELIMINADOS: Ocio
+NO INTRODUCIDO: ID2:::Maleta cabina:::Regalo:::Casi nuevo poco uso:::2025-06-15:::2025-06-15
+LOCALIZADO: ID2:::Libro usado:::Intercambio:::Buen estado general:::2025-06-15:::2026-03-05
+NO CAMBIADO: AA
+ANTERIORES A: 2026-10-01 --- ID10:::ID2 --- 
+EXISTENTE: ZZ
+NO CAMBIADO: id00
+INTRODUCIDO: AA:::Silla paseo bebe:::Compra:::Precio negociable:::2026-02-14:::2026-09-01
+INTRODUCIDO: id00:::Movil segunda mano:::Ocio:::Precio negociable:::2027-01-01:::2025-06-15
+PURGADOS: 2027-01-01
+-----LISTADO: 2
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+[ id00 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Precio negociable --- (2025-06-15)
+-----
+NO CAMBIADO: AA
+DESCONOCIDO: ID30
+ANTERIORES A: 2026-02-14 ---  --- 
+-----LISTADO: 2
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+[ id00 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Precio negociable --- (2025-06-15)
+-----
+ANTERIORES A: 2026-02-14 ---  --- 
+DE CATEGORIA: en venta ---  --- 
+CATEGORIA CONOCIDA: Ocio
+ANTERIORES A: 2026-09-01 ---  --- 
+-----LISTADO: 2
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+[ id00 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Precio negociable --- (2025-06-15)
+-----
+ANTERIORES A: 2026-06-11 ---  --- 
+-----LISTADO: 2
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+[ id00 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Precio negociable --- (2025-06-15)
+-----
+NO LOCALIZADO: ID00
+INTRODUCIDO: ID02:::Sofa tres plazas:::Ocio:::Entrega en mano:::2026-10-01:::2026-03-05
+DESCONOCIDO: AA
+NO CAMBIADO: ID05
+DE CATEGORIA: Regalo --- ZZ --- 
+DE CATEGORIA: En venta ---  --- 
+INTRODUCIDO: ID12:::Bici de montana:::Intercambio:::Regalo incluido:::2026-03-05:::2024-01-01
+INTRODUCIDO: A:::Maleta cabina:::En venta:::Varias unidades:::2026-09-20:::2027-01-01
+INTRODUCIDO: ID00:::Maleta cabina:::Ocio:::Entrega en mano:::2024-01-01:::2026-10-10
+ELIMINADOS: En venta
+NO ELIMINADOS: Compra
+NO INTRODUCIDO: ZZ:::Movil segunda mano:::Regalo:::Entrega en mano:::2026-10-01:::2026-06-11
+DESCONOCIDO: ID05
+NO INTRODUCIDO: ID12:::Libro usado:::En venta:::Precio negociable:::2026-06-11:::2026-03-05
+INTRODUCIDO: ID100:::Libro usado:::Regalo:::Varias unidades:::2026-09-20:::2026-12-31
+ELIMINADOS: Ocio
+NO PURGADOS: 2024-01-01
+INTRODUCIDO: ID10:::Bici de montana:::en venta:::Varias unidades:::2023-11-20:::2026-03-05
+INTRODUCIDO: ID07:::Bici de montana:::Intercambio:::Buen estado general:::2026-06-11:::2026-10-10
+NO BORRADO: ID05
+NO BORRADO: AA
+NO CAMBIADO: ID05
+NO INTRODUCIDO: ZZ:::Mesa grande roble:::Hogar:::Regalo incluido:::2026-09-01:::2024-01-01
+LOCALIZADO: ID12:::Bici de montana:::Intercambio:::Regalo incluido:::2026-03-05:::2024-01-01
+NO BORRADO: ID30
+CAMBIADO: ID10:::Movil segunda mano:::Hogar:::Varias unidades:::2026-06-11:::2026-09-20
+-----LISTADO: 5
+[ ID07 -de-> Intercambio ;;; Bici de montana ] (2026-06-11) --- Buen estado general --- (2026-10-10)
+[ ID10 -de-> Hogar ;;; Movil segunda mano ] (2026-06-11) --- Varias unidades --- (2026-09-20)
+[ ID100 -de-> Regalo ;;; Libro usado ] (2026-09-20) --- Varias unidades --- (2026-12-31)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2026-03-05) --- Regalo incluido --- (2024-01-01)
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+-----
+CATEGORIA CONOCIDA: Regalo
+CAMBIADO: ID10:::Bici de montana:::Intercambio:::Precio negociable:::2026-02-14:::2024-01-01
+INTRODUCIDO: id00:::Bici de montana:::En venta:::Varias unidades:::2023-11-20:::2024-01-01
+-----LISTADO: 6
+[ ID07 -de-> Intercambio ;;; Bici de montana ] (2026-06-11) --- Buen estado general --- (2026-10-10)
+[ ID10 -de-> Intercambio ;;; Bici de montana ] (2026-02-14) --- Precio negociable --- (2024-01-01)
+[ ID100 -de-> Regalo ;;; Libro usado ] (2026-09-20) --- Varias unidades --- (2026-12-31)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2026-03-05) --- Regalo incluido --- (2024-01-01)
+[ ZZ -de-> Regalo ;;; Bici de montana ] (2027-01-01) --- Con algun detalle menor --- (2026-10-10)
+[ id00 -de-> En venta ;;; Bici de montana ] (2023-11-20) --- Varias unidades --- (2024-01-01)
+-----
+NO CAMBIADO: A

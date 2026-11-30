@@ -1,0 +1,56 @@
+ANTERIORES A: 2026-09-20 ---  --- 
+NO CAMBIADO: ID05
+-----LISTADO: 0
+-----
+CATEGORIA DESCONOCIDA: Ocio
+NO BORRADO: ID02
+DE CATEGORIA: Hogar ---  --- 
+NO PURGADOS: 2026-09-20
+INTRODUCIDO: ID01:::Libro usado:::Compra:::Precio negociable:::2026-10-01:::2026-09-20
+-----LISTADO: 1
+[ ID01 -de-> Compra ;;; Libro usado ] (2026-10-01) --- Precio negociable --- (2026-09-20)
+-----
+DE CATEGORIA: Hogar ---  --- 
+INTRODUCIDO: A:::Movil segunda mano:::Hogar:::Entrega en mano:::2026-03-05:::2027-01-01
+NO LOCALIZADO: AA
+ELIMINADOS: Hogar
+NO ELIMINADOS: Hogar
+INTRODUCIDO: ID12:::Silla paseo bebe:::Intercambio:::Regalo incluido:::2027-01-01:::2026-10-10
+NO CAMBIADO: ID00
+NO CAMBIADO: ID10
+NO ELIMINADOS: En venta
+CATEGORIA DESCONOCIDA: Regalo
+NO PURGADOS: 2026-03-05
+CATEGORIA DESCONOCIDA: Hogar
+NO INTRODUCIDO: ID12:::Silla paseo bebe:::Hogar:::Casi nuevo poco uso:::2026-09-01:::2026-10-01
+DE CATEGORIA: Hogar ---  --- 
+DE CATEGORIA: Intercambio --- ID12 --- 
+NO INTRODUCIDO: ID01:::Bici de montana:::Compra:::Precio negociable:::2026-09-20:::2025-06-15
+ANTERIORES A: 2026-10-01 ---  --- 
+-----LISTADO: 2
+[ ID01 -de-> Compra ;;; Libro usado ] (2026-10-01) --- Precio negociable --- (2026-09-20)
+[ ID12 -de-> Intercambio ;;; Silla paseo bebe ] (2027-01-01) --- Regalo incluido --- (2026-10-10)
+-----
+ANTERIORES A: 2023-11-20 ---  --- 
+NO PURGADOS: 2023-11-20
+INTRODUCIDO: ID02:::Movil segunda mano:::en venta:::Varias unidades:::2027-01-01:::2026-09-20
+NO BORRADO: ID30
+NO CAMBIADO: ID00
+NO INTRODUCIDO: ID12:::Sofa tres plazas:::Regalo:::Buen estado general:::2023-11-20:::2026-10-10
+NO PURGADOS: 2026-09-20
+ANTERIORES A: 2026-09-01 ---  --- 
+ANTERIORES A: 2027-01-01 --- ID01 --- 
+CAMBIADO: ID02:::Bici de montana:::Ocio:::Casi nuevo poco uso:::2026-12-31:::2026-09-01
+INTRODUCIDO: A:::Libro usado:::en venta:::Precio negociable:::2026-10-01:::2026-09-01
+NO BORRADO: ID05
+-----LISTADO: 4
+[ A -de-> en venta ;;; Libro usado ] (2026-10-01) --- Precio negociable --- (2026-09-01)
+[ ID01 -de-> Compra ;;; Libro usado ] (2026-10-01) --- Precio negociable --- (2026-09-20)
+[ ID02 -de-> Ocio ;;; Bici de montana ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-01)
+[ ID12 -de-> Intercambio ;;; Silla paseo bebe ] (2027-01-01) --- Regalo incluido --- (2026-10-10)
+-----
+NO BORRADO: ID00
+NO PURGADOS: 2026-09-01
+DE CATEGORIA: Compra --- ID01 --- 
+CAMBIADO: A:::Sofa tres plazas:::en venta:::Precio negociable:::2023-11-20:::2026-10-10
+PURGADOS: 2027-01-01

@@ -1,0 +1,186 @@
+LT
+C
+ID30
+Movil segunda mano
+Buen estado general
+Hogar
+2026-03-05
+2026-09-01
+P
+2026-09-01
+B
+ID07
+A
+ID00
+Maleta cabina
+Entrega en mano
+Hogar
+2026-10-10
+2026-09-20
+EC
+En venta
+A
+ID07
+Movil segunda mano
+Precio negociable
+Intercambio
+2026-06-11
+2026-12-31
+BC
+Intercambio
+LT
+C
+ID30
+Movil segunda mano
+Buen estado general
+en venta
+2027-01-01
+2026-09-01
+C
+ID30
+Bici de montana
+Entrega en mano
+en venta
+2024-01-01
+2025-06-15
+A
+ID12
+Bici de montana
+Buen estado general
+Hogar
+2027-01-01
+2026-10-10
+LT
+O
+ID30
+LT
+EC
+Compra
+LT
+LT
+A
+ID12
+Maleta cabina
+Con algun detalle menor
+Compra
+2026-03-05
+2026-10-10
+LO
+2026-06-11
+O
+ID02
+A
+ID40
+Mesa grande roble
+Con algun detalle menor
+En venta
+2026-10-10
+2026-10-10
+LC
+Regalo
+P
+2026-09-20
+P
+2026-12-31
+E
+ID10
+C
+ID40
+Libro usado
+Con algun detalle menor
+en venta
+2026-09-01
+2026-10-10
+C
+ID01
+Maleta cabina
+Varias unidades
+en venta
+2026-02-14
+2026-02-14
+A
+ID20
+Mesa grande roble
+Precio negociable
+Regalo
+2026-10-01
+2026-10-01
+LT
+E
+ID02
+EC
+Ocio
+C
+ID20
+Sofa tres plazas
+Buen estado general
+En venta
+2027-01-01
+2026-03-05
+LT
+A
+ID2
+Libro usado
+Con algun detalle menor
+Intercambio
+2026-06-11
+2026-03-05
+LT
+B
+ID100
+B
+ID07
+E
+ID100
+LO
+2026-10-01
+P
+2026-02-14
+LO
+2026-09-01
+LT
+A
+ID10
+Bici de montana
+Regalo incluido
+Hogar
+2024-01-01
+2026-06-11
+BC
+Compra
+P
+2026-03-05
+B
+ID40
+P
+2026-10-10
+LT
+EC
+En venta
+B
+AA
+P
+2027-01-01
+E
+ID10
+LO
+2026-09-01
+A
+ZZ
+Sofa tres plazas
+Varias unidades
+En venta
+2026-10-10
+2026-03-05
+E
+ID2
+P
+2025-06-15
+C
+ID12
+Bici de montana
+Buen estado general
+en venta
+2024-01-01
+2026-06-11
+LT

@@ -1,0 +1,83 @@
+CATEGORIA DESCONOCIDA: Regalo
+CATEGORIA DESCONOCIDA: En venta
+INTRODUCIDO: ID2:::Libro usado:::Ocio:::Varias unidades:::2026-06-11:::2024-01-01
+NO BORRADO: ID07
+INTRODUCIDO: ID00:::Libro usado:::En venta:::Varias unidades:::2026-03-05:::2026-09-20
+DESCONOCIDO: ID05
+-----LISTADO: 2
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-03-05) --- Varias unidades --- (2026-09-20)
+[ ID2 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2024-01-01)
+-----
+NO CAMBIADO: ID30
+INTRODUCIDO: ZZ:::Mesa grande roble:::Regalo:::Entrega en mano:::2026-06-11:::2026-03-05
+INTRODUCIDO: ID12:::Maleta cabina:::Hogar:::Casi nuevo poco uso:::2026-09-20:::2026-02-14
+-----LISTADO: 4
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-03-05) --- Varias unidades --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Maleta cabina ] (2026-09-20) --- Casi nuevo poco uso --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2024-01-01)
+[ ZZ -de-> Regalo ;;; Mesa grande roble ] (2026-06-11) --- Entrega en mano --- (2026-03-05)
+-----
+-----LISTADO: 4
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-03-05) --- Varias unidades --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Maleta cabina ] (2026-09-20) --- Casi nuevo poco uso --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2024-01-01)
+[ ZZ -de-> Regalo ;;; Mesa grande roble ] (2026-06-11) --- Entrega en mano --- (2026-03-05)
+-----
+INTRODUCIDO: ID30:::Mesa grande roble:::Compra:::Con algun detalle menor:::2023-11-20:::2025-06-15
+LOCALIZADO: ID00:::Libro usado:::En venta:::Varias unidades:::2026-03-05:::2026-09-20
+PURGADOS: 2026-12-31
+ANTERIORES A: 2024-01-01 ---  --- 
+INTRODUCIDO: ID30:::Maleta cabina:::Ocio:::Buen estado general:::2027-01-01:::2026-10-01
+NO CAMBIADO: ID07
+-----LISTADO: 1
+[ ID30 -de-> Ocio ;;; Maleta cabina ] (2027-01-01) --- Buen estado general --- (2026-10-01)
+-----
+DESCONOCIDO: ID02
+CAMBIADO: ID30:::Libro usado:::En venta:::Casi nuevo poco uso:::2026-09-20:::2026-06-11
+DESCONOCIDO: ID02
+CATEGORIA DESCONOCIDA: Hogar
+NO BORRADO: ID05
+NO PURGADOS: 2026-03-05
+ANTERIORES A: 2026-10-10 --- ID30 --- 
+NO CAMBIADO: ID20
+-----LISTADO: 1
+[ ID30 -de-> En venta ;;; Libro usado ] (2026-09-20) --- Casi nuevo poco uso --- (2026-06-11)
+-----
+NO LOCALIZADO: ZZ
+DESCONOCIDO: ID2
+NO ELIMINADOS: Regalo
+NO CAMBIADO: ID01
+NO BORRADO: ID02
+INTRODUCIDO: id00:::Mesa grande roble:::Compra:::Entrega en mano:::2026-03-05:::2026-10-01
+NO LOCALIZADO: ID40
+-----LISTADO: 2
+[ ID30 -de-> En venta ;;; Libro usado ] (2026-09-20) --- Casi nuevo poco uso --- (2026-06-11)
+[ id00 -de-> Compra ;;; Mesa grande roble ] (2026-03-05) --- Entrega en mano --- (2026-10-01)
+-----
+INTRODUCIDO: ID05:::Libro usado:::Regalo:::Regalo incluido:::2027-01-01:::2026-02-14
+NO CAMBIADO: A
+NO BORRADO: AA
+INTRODUCIDO: ID20:::Sofa tres plazas:::Regalo:::Buen estado general:::2026-10-01:::2027-01-01
+DE CATEGORIA: Compra --- id00 --- 
+NO LOCALIZADO: ID07
+INTRODUCIDO: ID12:::Libro usado:::en venta:::Regalo incluido:::2026-10-10:::2026-10-01
+DE CATEGORIA: Ocio ---  --- 
+CATEGORIA CONOCIDA: Regalo
+CAMBIADO: id00:::Movil segunda mano:::Intercambio:::Con algun detalle menor:::2026-03-05:::2026-12-31
+DE CATEGORIA: En venta --- ID30 --- 
+NO BORRADO: ID40
+EXISTENTE: ID05
+PURGADOS: 2026-06-11
+NO LOCALIZADO: id00
+INTRODUCIDO: id00:::Maleta cabina:::Hogar:::Precio negociable:::2025-06-15:::2026-03-05
+INTRODUCIDO: ID10:::Mesa grande roble:::Hogar:::Buen estado general:::2027-01-01:::2027-01-01
+DE CATEGORIA: Intercambio ---  --- 
+ELIMINADOS: Hogar
+ANTERIORES A: 2024-01-01 ---  --- 
+NO LOCALIZADO: ID10
+NO CAMBIADO: ID100
+CATEGORIA CONOCIDA: En venta
+NO CAMBIADO: ID07
+EXISTENTE: ID30
+CATEGORIA CONOCIDA: Regalo
+NO CAMBIADO: AA

@@ -1,0 +1,238 @@
+O
+ZZ
+B
+ID01
+LT
+LT
+B
+ID12
+C
+ID100
+Mesa grande roble
+Varias unidades
+En venta
+2026-06-11
+2026-12-31
+EC
+En venta
+E
+ID100
+P
+2026-09-20
+LC
+Intercambio
+C
+ZZ
+Maleta cabina
+Entrega en mano
+Ocio
+2024-01-01
+2026-10-10
+LT
+A
+ID10
+Silla paseo bebe
+Buen estado general
+en venta
+2027-01-01
+2023-11-20
+P
+2024-01-01
+B
+ID2
+A
+ID12
+Libro usado
+Precio negociable
+Hogar
+2025-06-15
+2026-10-01
+A
+ZZ
+Mesa grande roble
+Precio negociable
+en venta
+2026-03-05
+2026-09-20
+LC
+Compra
+B
+ID10
+C
+ID07
+Sofa tres plazas
+Precio negociable
+Hogar
+2025-06-15
+2026-10-01
+O
+ID30
+BC
+Intercambio
+LT
+B
+ID2
+LT
+LO
+2026-06-11
+C
+ID20
+Mesa grande roble
+Casi nuevo poco uso
+Intercambio
+2025-06-15
+2026-06-11
+A
+ID00
+Sofa tres plazas
+Entrega en mano
+Intercambio
+2024-01-01
+2024-01-01
+LO
+2024-01-01
+LT
+EC
+Compra
+C
+ID2
+Mesa grande roble
+Varias unidades
+Hogar
+2026-10-10
+2023-11-20
+LT
+E
+ID2
+BC
+Compra
+LO
+2024-01-01
+LT
+A
+ID02
+Libro usado
+Casi nuevo poco uso
+Regalo
+2026-03-05
+2026-02-14
+A
+ID07
+Maleta cabina
+Entrega en mano
+Intercambio
+2023-11-20
+2026-09-20
+C
+A
+Sofa tres plazas
+Regalo incluido
+Regalo
+2023-11-20
+2026-09-01
+E
+ID2
+C
+ID40
+Sofa tres plazas
+Buen estado general
+en venta
+2026-09-01
+2026-09-01
+C
+AA
+Bici de montana
+Regalo incluido
+Regalo
+2026-09-20
+2023-11-20
+EC
+En venta
+A
+ID40
+Sofa tres plazas
+Entrega en mano
+Intercambio
+2024-01-01
+2026-02-14
+A
+ID2
+Bici de montana
+Entrega en mano
+Hogar
+2026-03-05
+2025-06-15
+A
+ID00
+Sofa tres plazas
+Casi nuevo poco uso
+en venta
+2026-03-05
+2026-02-14
+E
+ID07
+BC
+Hogar
+A
+ID10
+Bici de montana
+Buen estado general
+Compra
+2026-09-20
+2026-12-31
+LT
+A
+ZZ
+Libro usado
+Buen estado general
+Hogar
+2023-11-20
+2024-01-01
+P
+2026-02-14
+C
+A
+Libro usado
+Regalo incluido
+Hogar
+2026-12-31
+2024-01-01
+A
+ID12
+Bici de montana
+Regalo incluido
+Hogar
+2023-11-20
+2026-10-10
+C
+ZZ
+Maleta cabina
+Casi nuevo poco uso
+Regalo
+2026-10-01
+2027-01-01
+E
+ID05
+P
+2024-01-01
+EC
+Intercambio
+E
+ID01
+LO
+2025-06-15
+LT
+BC
+Ocio
+BC
+Intercambio
+LT
+A
+ID20
+Movil segunda mano
+Varias unidades
+En venta
+2026-10-10
+2026-10-10
+BC
+Intercambio

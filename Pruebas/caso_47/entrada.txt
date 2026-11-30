@@ -1,0 +1,204 @@
+C
+id00
+Sofa tres plazas
+Regalo incluido
+en venta
+2026-09-20
+2026-03-05
+B
+ID30
+O
+ID02
+LC
+En venta
+A
+ID10
+Mesa grande roble
+Buen estado general
+Intercambio
+2026-03-05
+2027-01-01
+LT
+A
+ID30
+Mesa grande roble
+Varias unidades
+Intercambio
+2026-09-20
+2024-01-01
+A
+ID05
+Libro usado
+Precio negociable
+en venta
+2024-01-01
+2023-11-20
+BC
+Intercambio
+A
+ID07
+Sofa tres plazas
+Entrega en mano
+En venta
+2026-02-14
+2026-09-01
+LT
+A
+ID05
+Libro usado
+Buen estado general
+Regalo
+2026-02-14
+2024-01-01
+A
+ID20
+Maleta cabina
+Regalo incluido
+en venta
+2023-11-20
+2026-09-01
+C
+ID20
+Sofa tres plazas
+Varias unidades
+en venta
+2026-06-11
+2026-09-20
+A
+ID2
+Movil segunda mano
+Con algun detalle menor
+Intercambio
+2026-10-10
+2026-03-05
+E
+ID100
+C
+ID00
+Silla paseo bebe
+Entrega en mano
+Compra
+2024-01-01
+2025-06-15
+B
+ID07
+LO
+2026-10-10
+LT
+LT
+O
+ID12
+LT
+O
+ID40
+A
+ID01
+Mesa grande roble
+Varias unidades
+Ocio
+2026-09-01
+2027-01-01
+P
+2025-06-15
+A
+id00
+Bici de montana
+Varias unidades
+Intercambio
+2026-03-05
+2026-09-20
+A
+ID20
+Libro usado
+Varias unidades
+En venta
+2026-02-14
+2025-06-15
+A
+ID40
+Maleta cabina
+Varias unidades
+Compra
+2026-09-01
+2026-12-31
+LO
+2023-11-20
+C
+ID20
+Silla paseo bebe
+Precio negociable
+En venta
+2024-01-01
+2023-11-20
+A
+ID40
+Libro usado
+Buen estado general
+Hogar
+2026-09-01
+2026-10-10
+A
+ID02
+Movil segunda mano
+Casi nuevo poco uso
+Intercambio
+2026-03-05
+2026-10-01
+C
+ID40
+Silla paseo bebe
+Regalo incluido
+Compra
+2027-01-01
+2026-09-01
+A
+ID07
+Maleta cabina
+Casi nuevo poco uso
+en venta
+2026-06-11
+2027-01-01
+LT
+A
+ID05
+Libro usado
+Buen estado general
+Ocio
+2023-11-20
+2026-12-31
+LC
+Ocio
+C
+ID05
+Mesa grande roble
+Casi nuevo poco uso
+Regalo
+2026-10-10
+2026-09-20
+BC
+Hogar
+B
+ID30
+C
+AA
+Bici de montana
+Regalo incluido
+Intercambio
+2026-02-14
+2026-02-14
+E
+ID07
+E
+ID12
+B
+ID10
+C
+ID2
+Movil segunda mano
+Precio negociable
+Regalo
+2026-12-31
+2024-01-01
+LT
+LT
+LT

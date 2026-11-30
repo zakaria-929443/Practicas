@@ -1,0 +1,74 @@
+NO PURGADOS: 2027-01-01
+-----LISTADO: 0
+-----
+NO CAMBIADO: ID02
+-----LISTADO: 0
+-----
+INTRODUCIDO: A:::Mesa grande roble:::Compra:::Varias unidades:::2025-06-15:::2026-09-20
+NO LOCALIZADO: ID01
+NO CAMBIADO: ID40
+CAMBIADO: A:::Silla paseo bebe:::Intercambio:::Entrega en mano:::2026-03-05:::2026-03-05
+NO ELIMINADOS: Regalo
+-----LISTADO: 1
+[ A -de-> Intercambio ;;; Silla paseo bebe ] (2026-03-05) --- Entrega en mano --- (2026-03-05)
+-----
+ANTERIORES A: 2026-03-05 ---  --- 
+NO INTRODUCIDO: A:::Sofa tres plazas:::en venta:::Con algun detalle menor:::2026-12-31:::2027-01-01
+CATEGORIA DESCONOCIDA: Ocio
+DESCONOCIDO: ID2
+EXISTENTE: A
+INTRODUCIDO: ID2:::Maleta cabina:::Hogar:::Con algun detalle menor:::2026-03-05:::2026-12-31
+NO CAMBIADO: ID12
+ANTERIORES A: 2024-01-01 ---  --- 
+INTRODUCIDO: ID01:::Silla paseo bebe:::en venta:::Regalo incluido:::2026-10-01:::2026-02-14
+NO BORRADO: ID12
+NO BORRADO: ID12
+INTRODUCIDO: ID07:::Silla paseo bebe:::en venta:::Precio negociable:::2026-02-14:::2026-09-20
+INTRODUCIDO: ID100:::Maleta cabina:::Regalo:::Con algun detalle menor:::2027-01-01:::2025-06-15
+NO INTRODUCIDO: ID100:::Mesa grande roble:::Ocio:::Casi nuevo poco uso:::2026-02-14:::2026-06-11
+CAMBIADO: ID100:::Mesa grande roble:::Intercambio:::Entrega en mano:::2026-03-05:::2026-09-01
+PURGADOS: 2026-09-20
+INTRODUCIDO: AA:::Bici de montana:::Hogar:::Buen estado general:::2026-09-01:::2026-10-10
+NO INTRODUCIDO: ID01:::Silla paseo bebe:::Ocio:::Precio negociable:::2026-10-01:::2026-02-14
+INTRODUCIDO: ID10:::Movil segunda mano:::Hogar:::Casi nuevo poco uso:::2026-12-31:::2024-01-01
+NO BORRADO: ID02
+INTRODUCIDO: ID2:::Bici de montana:::Ocio:::Regalo incluido:::2026-06-11:::2026-10-01
+INTRODUCIDO: ID02:::Bici de montana:::Ocio:::Con algun detalle menor:::2023-11-20:::2027-01-01
+INTRODUCIDO: ID05:::Libro usado:::Intercambio:::Casi nuevo poco uso:::2026-12-31:::2026-09-20
+DE CATEGORIA: En venta ---  --- 
+ELIMINADOS: Hogar
+NO LOCALIZADO: A
+-----LISTADO: 4
+[ ID01 -de-> en venta ;;; Silla paseo bebe ] (2026-10-01) --- Regalo incluido --- (2026-02-14)
+[ ID02 -de-> Ocio ;;; Bici de montana ] (2023-11-20) --- Con algun detalle menor --- (2027-01-01)
+[ ID05 -de-> Intercambio ;;; Libro usado ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-20)
+[ ID2 -de-> Ocio ;;; Bici de montana ] (2026-06-11) --- Regalo incluido --- (2026-10-01)
+-----
+INTRODUCIDO: AA:::Movil segunda mano:::Hogar:::Buen estado general:::2024-01-01:::2026-10-01
+NO INTRODUCIDO: ID02:::Bici de montana:::en venta:::Entrega en mano:::2026-02-14:::2026-10-01
+PURGADOS: 2026-12-31
+NO LOCALIZADO: ID100
+CATEGORIA DESCONOCIDA: Hogar
+LOCALIZADO: ID05:::Libro usado:::Intercambio:::Casi nuevo poco uso:::2026-12-31:::2026-09-20
+NO CAMBIADO: ID10
+DESCONOCIDO: A
+INTRODUCIDO: ID20:::Maleta cabina:::Regalo:::Casi nuevo poco uso:::2026-12-31:::2026-09-20
+INTRODUCIDO: ID10:::Libro usado:::En venta:::Entrega en mano:::2026-12-31:::2025-06-15
+-----LISTADO: 3
+[ ID05 -de-> Intercambio ;;; Libro usado ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-20)
+[ ID10 -de-> En venta ;;; Libro usado ] (2026-12-31) --- Entrega en mano --- (2025-06-15)
+[ ID20 -de-> Regalo ;;; Maleta cabina ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-20)
+-----
+INTRODUCIDO: AA:::Bici de montana:::Compra:::Buen estado general:::2024-01-01:::2026-03-05
+ANTERIORES A: 2026-12-31 --- AA --- 
+-----LISTADO: 4
+[ AA -de-> Compra ;;; Bici de montana ] (2024-01-01) --- Buen estado general --- (2026-03-05)
+[ ID05 -de-> Intercambio ;;; Libro usado ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-20)
+[ ID10 -de-> En venta ;;; Libro usado ] (2026-12-31) --- Entrega en mano --- (2025-06-15)
+[ ID20 -de-> Regalo ;;; Maleta cabina ] (2026-12-31) --- Casi nuevo poco uso --- (2026-09-20)
+-----
+INTRODUCIDO: ID00:::Silla paseo bebe:::Ocio:::Con algun detalle menor:::2027-01-01:::2024-01-01
+NO CAMBIADO: ID02
+ELIMINADOS: Compra
+INTRODUCIDO: ID2:::Sofa tres plazas:::Hogar:::Casi nuevo poco uso:::2025-06-15:::2026-12-31
+NO CAMBIADO: A

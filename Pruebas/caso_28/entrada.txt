@@ -1,0 +1,225 @@
+BC
+Ocio
+C
+ID20
+Sofa tres plazas
+Varias unidades
+en venta
+2027-01-01
+2023-11-20
+LC
+Intercambio
+A
+ID30
+Bici de montana
+Casi nuevo poco uso
+Ocio
+2026-10-10
+2024-01-01
+C
+ID100
+Mesa grande roble
+Buen estado general
+Hogar
+2026-03-05
+2026-06-11
+P
+2026-06-11
+A
+ID07
+Libro usado
+Buen estado general
+Regalo
+2026-02-14
+2026-10-01
+A
+ID100
+Libro usado
+Entrega en mano
+en venta
+2026-10-10
+2027-01-01
+EC
+Intercambio
+C
+ID12
+Maleta cabina
+Buen estado general
+Compra
+2023-11-20
+2026-09-01
+C
+ID01
+Maleta cabina
+Precio negociable
+Ocio
+2026-06-11
+2026-09-20
+A
+ID12
+Silla paseo bebe
+Entrega en mano
+Compra
+2026-09-20
+2026-03-05
+LT
+P
+2025-06-15
+E
+id00
+P
+2026-06-11
+B
+ID40
+A
+ID01
+Silla paseo bebe
+Con algun detalle menor
+Regalo
+2024-01-01
+2023-11-20
+BC
+Intercambio
+C
+ID20
+Movil segunda mano
+Con algun detalle menor
+Ocio
+2026-10-01
+2026-09-20
+A
+ID02
+Sofa tres plazas
+Con algun detalle menor
+Ocio
+2025-06-15
+2026-03-05
+A
+ID12
+Mesa grande roble
+Casi nuevo poco uso
+En venta
+2026-03-05
+2025-06-15
+EC
+Hogar
+A
+ID02
+Libro usado
+Con algun detalle menor
+en venta
+2026-12-31
+2026-10-01
+B
+ID05
+P
+2026-06-11
+E
+ID30
+E
+ID40
+LT
+P
+2026-06-11
+C
+ZZ
+Bici de montana
+Casi nuevo poco uso
+Hogar
+2024-01-01
+2026-10-01
+O
+ID12
+C
+ID30
+Bici de montana
+Regalo incluido
+Hogar
+2026-09-20
+2024-01-01
+A
+ID00
+Bici de montana
+Casi nuevo poco uso
+Intercambio
+2027-01-01
+2026-09-20
+A
+A
+Libro usado
+Casi nuevo poco uso
+en venta
+2026-12-31
+2026-10-01
+B
+ID05
+LC
+Hogar
+EC
+Regalo
+LC
+Ocio
+A
+ID02
+Bici de montana
+Entrega en mano
+En venta
+2026-12-31
+2024-01-01
+A
+ZZ
+Sofa tres plazas
+Con algun detalle menor
+en venta
+2027-01-01
+2026-06-11
+LO
+2026-09-01
+C
+ID20
+Bici de montana
+Varias unidades
+En venta
+2026-10-10
+2026-02-14
+P
+2026-03-05
+O
+ID01
+O
+ID20
+P
+2026-12-31
+A
+ID40
+Mesa grande roble
+Entrega en mano
+en venta
+2026-10-10
+2026-09-01
+LT
+A
+ID20
+Movil segunda mano
+Buen estado general
+Regalo
+2025-06-15
+2027-01-01
+O
+ID00
+E
+ID2
+LC
+Hogar
+E
+AA
+B
+ID07
+LO
+2026-09-01
+EC
+Hogar
+EC
+Intercambio
+LC
+en venta

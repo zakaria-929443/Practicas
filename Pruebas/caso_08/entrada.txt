@@ -1,0 +1,201 @@
+P
+2026-02-14
+P
+2026-06-11
+A
+AA
+Maleta cabina
+Varias unidades
+Compra
+2026-03-05
+2026-10-01
+LO
+2026-03-05
+C
+ID00
+Movil segunda mano
+Buen estado general
+Hogar
+2026-10-01
+2027-01-01
+A
+ID01
+Sofa tres plazas
+Varias unidades
+en venta
+2025-06-15
+2026-12-31
+P
+2023-11-20
+LO
+2026-02-14
+E
+ID10
+BC
+Ocio
+C
+ID12
+Silla paseo bebe
+Varias unidades
+Compra
+2026-12-31
+2026-03-05
+A
+AA
+Silla paseo bebe
+Varias unidades
+Hogar
+2023-11-20
+2026-10-01
+LT
+A
+ID01
+Movil segunda mano
+Precio negociable
+Ocio
+2026-02-14
+2026-10-10
+LO
+2027-01-01
+P
+2026-03-05
+EC
+Regalo
+A
+ID40
+Maleta cabina
+Varias unidades
+Ocio
+2026-10-10
+2026-06-11
+LO
+2023-11-20
+LC
+En venta
+LC
+en venta
+C
+ID05
+Movil segunda mano
+Precio negociable
+Compra
+2026-06-11
+2023-11-20
+A
+A
+Maleta cabina
+Casi nuevo poco uso
+En venta
+2024-01-01
+2025-06-15
+O
+ID30
+EC
+Ocio
+LT
+P
+2024-01-01
+LC
+Ocio
+C
+A
+Movil segunda mano
+Varias unidades
+Intercambio
+2026-10-01
+2026-10-10
+LO
+2026-10-10
+B
+ID2
+LO
+2025-06-15
+A
+ID00
+Libro usado
+Varias unidades
+Compra
+2026-09-01
+2026-09-01
+EC
+Hogar
+A
+ID02
+Silla paseo bebe
+Entrega en mano
+Regalo
+2027-01-01
+2026-09-20
+O
+id00
+LT
+B
+AA
+O
+AA
+BC
+Compra
+B
+ID10
+B
+ID02
+LO
+2026-03-05
+P
+2024-01-01
+A
+ID00
+Bici de montana
+Entrega en mano
+Ocio
+2026-09-01
+2027-01-01
+LO
+2026-06-11
+E
+ID00
+C
+ID07
+Bici de montana
+Precio negociable
+Intercambio
+2023-11-20
+2023-11-20
+BC
+Compra
+BC
+en venta
+A
+ID40
+Bici de montana
+Precio negociable
+Ocio
+2026-06-11
+2026-09-20
+C
+ID07
+Maleta cabina
+Precio negociable
+Regalo
+2027-01-01
+2027-01-01
+B
+ID12
+A
+A
+Silla paseo bebe
+Precio negociable
+Ocio
+2026-09-20
+2026-10-10
+E
+ID01
+A
+ID2
+Bici de montana
+Precio negociable
+en venta
+2024-01-01
+2026-09-01
+LC
+en venta

@@ -1,0 +1,76 @@
+INTRODUCIDO: ID12:::Sofa tres plazas:::En venta:::Casi nuevo poco uso:::2026-12-31:::2025-06-15
+NO BORRADO: ID40
+INTRODUCIDO: A:::Sofa tres plazas:::en venta:::Regalo incluido:::2026-09-01:::2026-10-01
+NO CAMBIADO: ID05
+NO BORRADO: id00
+CATEGORIA DESCONOCIDA: Hogar
+-----LISTADO: 2
+[ A -de-> en venta ;;; Sofa tres plazas ] (2026-09-01) --- Regalo incluido --- (2026-10-01)
+[ ID12 -de-> En venta ;;; Sofa tres plazas ] (2026-12-31) --- Casi nuevo poco uso --- (2025-06-15)
+-----
+ELIMINADOS: en venta
+ANTERIORES A: 2026-02-14 ---  --- 
+INTRODUCIDO: ID07:::Mesa grande roble:::Intercambio:::Entrega en mano:::2026-06-11:::2023-11-20
+INTRODUCIDO: ID20:::Sofa tres plazas:::Compra:::Entrega en mano:::2026-10-01:::2026-09-20
+INTRODUCIDO: ID100:::Libro usado:::en venta:::Regalo incluido:::2024-01-01:::2026-02-14
+ANTERIORES A: 2026-06-11 --- ID100 --- 
+CATEGORIA DESCONOCIDA: Hogar
+NO ELIMINADOS: Regalo
+-----LISTADO: 4
+[ ID07 -de-> Intercambio ;;; Mesa grande roble ] (2026-06-11) --- Entrega en mano --- (2023-11-20)
+[ ID100 -de-> en venta ;;; Libro usado ] (2024-01-01) --- Regalo incluido --- (2026-02-14)
+[ ID12 -de-> En venta ;;; Sofa tres plazas ] (2026-12-31) --- Casi nuevo poco uso --- (2025-06-15)
+[ ID20 -de-> Compra ;;; Sofa tres plazas ] (2026-10-01) --- Entrega en mano --- (2026-09-20)
+-----
+NO PURGADOS: 2024-01-01
+INTRODUCIDO: ID40:::Bici de montana:::En venta:::Varias unidades:::2026-10-10:::2026-09-20
+CAMBIADO: ID20:::Libro usado:::en venta:::Casi nuevo poco uso:::2026-09-20:::2026-03-05
+INTRODUCIDO: ID10:::Libro usado:::Hogar:::Varias unidades:::2026-09-01:::2027-01-01
+INTRODUCIDO: AA:::Bici de montana:::Regalo:::Casi nuevo poco uso:::2026-12-31:::2026-12-31
+NO CAMBIADO: A
+NO CAMBIADO: id00
+ELIMINADOS: Hogar
+NO ELIMINADOS: Hogar
+INTRODUCIDO: ID30:::Movil segunda mano:::En venta:::Buen estado general:::2026-09-01:::2026-02-14
+CAMBIADO: ID07:::Movil segunda mano:::Hogar:::Buen estado general:::2027-01-01:::2026-06-11
+ELIMINADOS: Regalo
+DESCONOCIDO: ID02
+DE CATEGORIA: en venta --- ID100:::ID20 --- 
+-----LISTADO: 6
+[ ID07 -de-> Hogar ;;; Movil segunda mano ] (2027-01-01) --- Buen estado general --- (2026-06-11)
+[ ID100 -de-> en venta ;;; Libro usado ] (2024-01-01) --- Regalo incluido --- (2026-02-14)
+[ ID12 -de-> En venta ;;; Sofa tres plazas ] (2026-12-31) --- Casi nuevo poco uso --- (2025-06-15)
+[ ID20 -de-> en venta ;;; Libro usado ] (2026-09-20) --- Casi nuevo poco uso --- (2026-03-05)
+[ ID30 -de-> En venta ;;; Movil segunda mano ] (2026-09-01) --- Buen estado general --- (2026-02-14)
+[ ID40 -de-> En venta ;;; Bici de montana ] (2026-10-10) --- Varias unidades --- (2026-09-20)
+-----
+CATEGORIA CONOCIDA: En venta
+DE CATEGORIA: En venta --- ID12:::ID40:::ID30 --- 
+NO BORRADO: ID02
+NO INTRODUCIDO: ID100:::Bici de montana:::En venta:::Casi nuevo poco uso:::2023-11-20:::2026-09-20
+PURGADOS: 2026-10-10
+NO CAMBIADO: id00
+INTRODUCIDO: ZZ:::Sofa tres plazas:::Intercambio:::Casi nuevo poco uso:::2024-01-01:::2026-02-14
+NO LOCALIZADO: id00
+NO LOCALIZADO: ID10
+NO INTRODUCIDO: ID07:::Maleta cabina:::en venta:::Entrega en mano:::2026-10-10:::2026-02-14
+-----LISTADO: 4
+[ ID07 -de-> Hogar ;;; Movil segunda mano ] (2027-01-01) --- Buen estado general --- (2026-06-11)
+[ ID12 -de-> En venta ;;; Sofa tres plazas ] (2026-12-31) --- Casi nuevo poco uso --- (2025-06-15)
+[ ID40 -de-> En venta ;;; Bici de montana ] (2026-10-10) --- Varias unidades --- (2026-09-20)
+[ ZZ -de-> Intercambio ;;; Sofa tres plazas ] (2024-01-01) --- Casi nuevo poco uso --- (2026-02-14)
+-----
+ANTERIORES A: 2026-10-01 --- ZZ --- 
+INTRODUCIDO: id00:::Libro usado:::Intercambio:::Buen estado general:::2024-01-01:::2026-09-20
+NO INTRODUCIDO: ID12:::Maleta cabina:::Compra:::Casi nuevo poco uso:::2024-01-01:::2026-09-01
+INTRODUCIDO: ID02:::Silla paseo bebe:::Regalo:::Regalo incluido:::2025-06-15:::2026-06-11
+EXISTENTE: id00
+PURGADOS: 2026-06-11
+CATEGORIA CONOCIDA: En venta
+NO CAMBIADO: A
+NO ELIMINADOS: en venta
+NO BORRADO: ID01
+DE CATEGORIA: Regalo ---  --- 
+PURGADOS: 2026-12-31
+INTRODUCIDO: ID01:::Movil segunda mano:::Ocio:::Precio negociable:::2026-10-10:::2026-02-14
+EXISTENTE: ID12

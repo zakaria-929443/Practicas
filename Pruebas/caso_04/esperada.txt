@@ -1,0 +1,56 @@
+NO LOCALIZADO: ID00
+NO PURGADOS: 2023-11-20
+INTRODUCIDO: ID2:::Libro usado:::Intercambio:::Regalo incluido:::2026-12-31:::2026-06-11
+CATEGORIA DESCONOCIDA: Compra
+CATEGORIA DESCONOCIDA: En venta
+INTRODUCIDO: ID07:::Movil segunda mano:::Regalo:::Con algun detalle menor:::2027-01-01:::2026-09-01
+INTRODUCIDO: ID10:::Maleta cabina:::Intercambio:::Regalo incluido:::2026-06-11:::2025-06-15
+CAMBIADO: ID10:::Movil segunda mano:::en venta:::Regalo incluido:::2027-01-01:::2026-10-01
+NO CAMBIADO: ID12
+NO PURGADOS: 2026-10-10
+CATEGORIA CONOCIDA: Regalo
+ELIMINADOS: Intercambio
+NO CAMBIADO: A
+DE CATEGORIA: Ocio ---  --- 
+INTRODUCIDO: ID12:::Maleta cabina:::Hogar:::Casi nuevo poco uso:::2023-11-20:::2027-01-01
+DE CATEGORIA: Compra ---  --- 
+INTRODUCIDO: A:::Mesa grande roble:::Hogar:::Precio negociable:::2023-11-20:::2026-06-11
+-----LISTADO: 4
+[ A -de-> Hogar ;;; Mesa grande roble ] (2023-11-20) --- Precio negociable --- (2026-06-11)
+[ ID07 -de-> Regalo ;;; Movil segunda mano ] (2027-01-01) --- Con algun detalle menor --- (2026-09-01)
+[ ID10 -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Regalo incluido --- (2026-10-01)
+[ ID12 -de-> Hogar ;;; Maleta cabina ] (2023-11-20) --- Casi nuevo poco uso --- (2027-01-01)
+-----
+NO ELIMINADOS: Ocio
+INTRODUCIDO: ID01:::Silla paseo bebe:::Hogar:::Casi nuevo poco uso:::2027-01-01:::2026-10-01
+DE CATEGORIA: en venta --- ID10 --- 
+PURGADOS: 2026-02-14
+-----LISTADO: 3
+[ ID01 -de-> Hogar ;;; Silla paseo bebe ] (2027-01-01) --- Casi nuevo poco uso --- (2026-10-01)
+[ ID07 -de-> Regalo ;;; Movil segunda mano ] (2027-01-01) --- Con algun detalle menor --- (2026-09-01)
+[ ID10 -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Regalo incluido --- (2026-10-01)
+-----
+CATEGORIA CONOCIDA: Regalo
+NO BORRADO: ID2
+NO PURGADOS: 2027-01-01
+NO LOCALIZADO: ID2
+INTRODUCIDO: ID12:::Silla paseo bebe:::En venta:::Casi nuevo poco uso:::2026-10-01:::2027-01-01
+NO ELIMINADOS: Compra
+DE CATEGORIA: Compra ---  --- 
+DE CATEGORIA: Regalo --- ID07 --- 
+DESCONOCIDO: ID02
+NO ELIMINADOS: Ocio
+NO BORRADO: A
+NO CAMBIADO: ID05
+NO BORRADO: ID2
+DESCONOCIDO: ZZ
+NO INTRODUCIDO: ID07:::Movil segunda mano:::Regalo:::Varias unidades:::2023-11-20:::2026-09-01
+CATEGORIA CONOCIDA: en venta
+NO CAMBIADO: ID05
+INTRODUCIDO: ID05:::Bici de montana:::Regalo:::Precio negociable:::2026-12-31:::2027-01-01
+NO PURGADOS: 2026-10-01
+NO PURGADOS: 2026-06-11
+CATEGORIA CONOCIDA: Hogar
+LOCALIZADO: ID07:::Movil segunda mano:::Regalo:::Con algun detalle menor:::2027-01-01:::2026-09-01
+INTRODUCIDO: ZZ:::Silla paseo bebe:::Compra:::Precio negociable:::2026-12-31:::2024-01-01
+ELIMINADOS: En venta

@@ -1,0 +1,219 @@
+EC
+Ocio
+A
+ID12
+Silla paseo bebe
+Buen estado general
+Compra
+2026-12-31
+2026-10-10
+A
+AA
+Maleta cabina
+Varias unidades
+en venta
+2026-09-01
+2026-09-01
+LC
+Intercambio
+LT
+A
+ID10
+Maleta cabina
+Varias unidades
+Regalo
+2026-09-20
+2026-06-11
+LT
+A
+ID20
+Libro usado
+Regalo incluido
+Hogar
+2023-11-20
+2026-09-01
+B
+ID12
+B
+ID2
+EC
+Intercambio
+LC
+Compra
+BC
+Ocio
+LO
+2025-06-15
+EC
+Regalo
+C
+ID10
+Movil segunda mano
+Casi nuevo poco uso
+Hogar
+2024-01-01
+2026-10-10
+A
+A
+Maleta cabina
+Varias unidades
+Compra
+2026-02-14
+2026-03-05
+LT
+BC
+Hogar
+O
+ID2
+A
+AA
+Movil segunda mano
+Varias unidades
+Compra
+2023-11-20
+2026-09-20
+A
+id00
+Libro usado
+Regalo incluido
+Compra
+2025-06-15
+2025-06-15
+A
+ID12
+Bici de montana
+Regalo incluido
+Compra
+2026-02-14
+2023-11-20
+BC
+en venta
+A
+ID07
+Movil segunda mano
+Varias unidades
+en venta
+2026-12-31
+2026-02-14
+LT
+A
+ID40
+Mesa grande roble
+Entrega en mano
+Hogar
+2026-02-14
+2024-01-01
+C
+ID10
+Sofa tres plazas
+Casi nuevo poco uso
+Compra
+2024-01-01
+2025-06-15
+LT
+A
+ID30
+Silla paseo bebe
+Con algun detalle menor
+Compra
+2023-11-20
+2025-06-15
+LO
+2023-11-20
+A
+ID00
+Maleta cabina
+Regalo incluido
+Ocio
+2025-06-15
+2026-09-20
+P
+2026-03-05
+B
+ID07
+A
+ID10
+Mesa grande roble
+Buen estado general
+En venta
+2027-01-01
+2023-11-20
+C
+ID2
+Bici de montana
+Con algun detalle menor
+En venta
+2026-09-01
+2026-12-31
+B
+ID40
+LC
+En venta
+LT
+BC
+Ocio
+LT
+LC
+En venta
+P
+2023-11-20
+O
+ID10
+E
+ID01
+A
+ID05
+Sofa tres plazas
+Regalo incluido
+Regalo
+2026-02-14
+2026-02-14
+C
+ID100
+Sofa tres plazas
+Con algun detalle menor
+en venta
+2026-09-01
+2026-12-31
+A
+ID2
+Movil segunda mano
+Entrega en mano
+Intercambio
+2026-02-14
+2026-09-20
+A
+ID100
+Libro usado
+Regalo incluido
+Hogar
+2026-12-31
+2026-09-20
+LT
+A
+ZZ
+Libro usado
+Precio negociable
+Hogar
+2025-06-15
+2026-09-01
+A
+AA
+Sofa tres plazas
+Buen estado general
+en venta
+2025-06-15
+2026-12-31
+E
+ID07
+B
+ID20
+A
+ID30
+Mesa grande roble
+Buen estado general
+Intercambio
+2026-02-14
+2027-01-01
+LC
+En venta

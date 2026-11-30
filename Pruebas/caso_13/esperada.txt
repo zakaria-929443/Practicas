@@ -1,0 +1,91 @@
+NO ELIMINADOS: en venta
+INTRODUCIDO: AA:::Maleta cabina:::Compra:::Con algun detalle menor:::2026-12-31:::2024-01-01
+DE CATEGORIA: En venta ---  --- 
+INTRODUCIDO: ID2:::Silla paseo bebe:::Regalo:::Varias unidades:::2026-02-14:::2026-02-14
+NO INTRODUCIDO: AA:::Movil segunda mano:::En venta:::Regalo incluido:::2024-01-01:::2026-10-01
+DESCONOCIDO: id00
+CATEGORIA DESCONOCIDA: en venta
+NO BORRADO: ID40
+INTRODUCIDO: ID20:::Silla paseo bebe:::en venta:::Varias unidades:::2024-01-01:::2026-09-20
+-----LISTADO: 3
+[ AA -de-> Compra ;;; Maleta cabina ] (2026-12-31) --- Con algun detalle menor --- (2024-01-01)
+[ ID2 -de-> Regalo ;;; Silla paseo bebe ] (2026-02-14) --- Varias unidades --- (2026-02-14)
+[ ID20 -de-> en venta ;;; Silla paseo bebe ] (2024-01-01) --- Varias unidades --- (2026-09-20)
+-----
+DESCONOCIDO: ID100
+BORRADO: ID20
+INTRODUCIDO: ID02:::Libro usado:::En venta:::Regalo incluido:::2026-10-10:::2026-09-20
+INTRODUCIDO: id00:::Movil segunda mano:::Regalo:::Buen estado general:::2026-02-14:::2024-01-01
+CATEGORIA DESCONOCIDA: Intercambio
+BORRADO: ID02
+NO CAMBIADO: ZZ
+DESCONOCIDO: ID05
+-----LISTADO: 3
+[ AA -de-> Compra ;;; Maleta cabina ] (2026-12-31) --- Con algun detalle menor --- (2024-01-01)
+[ ID2 -de-> Regalo ;;; Silla paseo bebe ] (2026-02-14) --- Varias unidades --- (2026-02-14)
+[ id00 -de-> Regalo ;;; Movil segunda mano ] (2026-02-14) --- Buen estado general --- (2024-01-01)
+-----
+NO INTRODUCIDO: ID2:::Silla paseo bebe:::En venta:::Varias unidades:::2026-02-14:::2026-03-05
+ANTERIORES A: 2027-01-01 --- id00:::ID2:::AA --- 
+NO INTRODUCIDO: AA:::Sofa tres plazas:::Ocio:::Entrega en mano:::2024-01-01:::2025-06-15
+CAMBIADO: id00:::Bici de montana:::Hogar:::Con algun detalle menor:::2024-01-01:::2026-09-01
+ANTERIORES A: 2026-10-10 --- id00:::ID2 --- 
+NO LOCALIZADO: ID100
+INTRODUCIDO: ID10:::Libro usado:::En venta:::Con algun detalle menor:::2026-06-11:::2026-09-20
+DE CATEGORIA: En venta --- ID10 --- 
+DESCONOCIDO: ID100
+CATEGORIA DESCONOCIDA: Ocio
+CAMBIADO: AA:::Libro usado:::Regalo:::Varias unidades:::2026-09-20:::2024-01-01
+NO CAMBIADO: ID01
+PURGADOS: 2026-03-05
+NO CAMBIADO: ID07
+-----LISTADO: 2
+[ AA -de-> Regalo ;;; Libro usado ] (2026-09-20) --- Varias unidades --- (2024-01-01)
+[ ID10 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Con algun detalle menor --- (2026-09-20)
+-----
+NO INTRODUCIDO: AA:::Bici de montana:::En venta:::Entrega en mano:::2027-01-01:::2026-09-01
+PURGADOS: 2027-01-01
+NO CAMBIADO: ID40
+NO PURGADOS: 2026-12-31
+NO ELIMINADOS: Ocio
+NO ELIMINADOS: En venta
+CATEGORIA DESCONOCIDA: en venta
+NO LOCALIZADO: ID30
+NO ELIMINADOS: en venta
+DE CATEGORIA: Compra ---  --- 
+NO LOCALIZADO: ID2
+-----LISTADO: 0
+-----
+INTRODUCIDO: AA:::Mesa grande roble:::Intercambio:::Casi nuevo poco uso:::2026-03-05:::2027-01-01
+NO LOCALIZADO: ID07
+-----LISTADO: 1
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-03-05) --- Casi nuevo poco uso --- (2027-01-01)
+-----
+NO CAMBIADO: A
+LOCALIZADO: AA:::Mesa grande roble:::Intercambio:::Casi nuevo poco uso:::2026-03-05:::2027-01-01
+ANTERIORES A: 2026-10-10 --- AA --- 
+ANTERIORES A: 2026-12-31 --- AA --- 
+DESCONOCIDO: ZZ
+-----LISTADO: 1
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-03-05) --- Casi nuevo poco uso --- (2027-01-01)
+-----
+INTRODUCIDO: ID30:::Libro usado:::en venta:::Entrega en mano:::2026-10-01:::2026-06-11
+-----LISTADO: 2
+[ AA -de-> Intercambio ;;; Mesa grande roble ] (2026-03-05) --- Casi nuevo poco uso --- (2027-01-01)
+[ ID30 -de-> en venta ;;; Libro usado ] (2026-10-01) --- Entrega en mano --- (2026-06-11)
+-----
+PURGADOS: 2026-12-31
+INTRODUCIDO: ID30:::Silla paseo bebe:::En venta:::Precio negociable:::2026-06-11:::2026-02-14
+-----LISTADO: 1
+[ ID30 -de-> En venta ;;; Silla paseo bebe ] (2026-06-11) --- Precio negociable --- (2026-02-14)
+-----
+CATEGORIA DESCONOCIDA: en venta
+CATEGORIA CONOCIDA: En venta
+NO ELIMINADOS: Intercambio
+NO INTRODUCIDO: ID30:::Movil segunda mano:::Ocio:::Casi nuevo poco uso:::2023-11-20:::2026-10-01
+NO BORRADO: ID20
+NO BORRADO: id00
+NO CAMBIADO: id00
+-----LISTADO: 1
+[ ID30 -de-> En venta ;;; Silla paseo bebe ] (2026-06-11) --- Precio negociable --- (2026-02-14)
+-----

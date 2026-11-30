@@ -1,0 +1,221 @@
+E
+ID30
+A
+ID12
+Bici de montana
+Entrega en mano
+Intercambio
+2025-06-15
+2026-02-14
+LO
+2026-09-01
+LC
+Compra
+BC
+Ocio
+E
+id00
+LC
+Regalo
+EC
+Ocio
+C
+A
+Maleta cabina
+Con algun detalle menor
+Compra
+2026-09-20
+2026-10-10
+O
+AA
+A
+ID30
+Maleta cabina
+Con algun detalle menor
+En venta
+2027-01-01
+2024-01-01
+E
+ID07
+E
+ID100
+A
+ID2
+Maleta cabina
+Casi nuevo poco uso
+Ocio
+2026-06-11
+2027-01-01
+A
+id00
+Mesa grande roble
+Varias unidades
+Intercambio
+2026-12-31
+2025-06-15
+C
+ID00
+Libro usado
+Precio negociable
+Intercambio
+2026-09-20
+2026-02-14
+B
+ID40
+A
+ID30
+Maleta cabina
+Entrega en mano
+En venta
+2027-01-01
+2026-12-31
+O
+ID100
+LT
+A
+ID00
+Movil segunda mano
+Regalo incluido
+En venta
+2026-09-20
+2024-01-01
+BC
+Hogar
+A
+ID05
+Mesa grande roble
+Varias unidades
+en venta
+2026-10-01
+2026-09-20
+LT
+P
+2024-01-01
+LO
+2026-03-05
+C
+ID07
+Movil segunda mano
+Casi nuevo poco uso
+En venta
+2026-06-11
+2026-09-01
+LT
+E
+ID12
+EC
+Intercambio
+C
+ID02
+Sofa tres plazas
+Buen estado general
+Regalo
+2026-09-20
+2026-06-11
+LT
+LC
+En venta
+C
+ID01
+Maleta cabina
+Buen estado general
+en venta
+2025-06-15
+2026-06-11
+A
+ID00
+Movil segunda mano
+Regalo incluido
+Intercambio
+2024-01-01
+2026-10-01
+C
+AA
+Mesa grande roble
+Varias unidades
+Ocio
+2026-09-01
+2023-11-20
+BC
+en venta
+A
+ID12
+Silla paseo bebe
+Precio negociable
+en venta
+2026-09-20
+2026-03-05
+BC
+En venta
+EC
+Intercambio
+C
+ID05
+Bici de montana
+Entrega en mano
+Intercambio
+2026-02-14
+2026-10-10
+LT
+A
+ID07
+Silla paseo bebe
+Precio negociable
+Ocio
+2026-06-11
+2026-03-05
+C
+AA
+Bici de montana
+Entrega en mano
+Hogar
+2026-03-05
+2026-06-11
+B
+AA
+A
+ID07
+Maleta cabina
+Casi nuevo poco uso
+Intercambio
+2024-01-01
+2023-11-20
+LT
+P
+2026-09-01
+A
+ID01
+Sofa tres plazas
+Entrega en mano
+Hogar
+2026-10-10
+2023-11-20
+A
+A
+Libro usado
+Casi nuevo poco uso
+Compra
+2026-06-11
+2026-12-31
+C
+ID2
+Sofa tres plazas
+Con algun detalle menor
+Compra
+2025-06-15
+2026-10-01
+A
+ID01
+Movil segunda mano
+Entrega en mano
+En venta
+2027-01-01
+2026-10-01
+LT
+A
+ID2
+Mesa grande roble
+Entrega en mano
+Hogar
+2024-01-01
+2026-03-05

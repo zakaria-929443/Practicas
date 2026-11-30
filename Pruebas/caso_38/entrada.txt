@@ -1,0 +1,223 @@
+O
+ID20
+BC
+Hogar
+A
+ID20
+Sofa tres plazas
+Casi nuevo poco uso
+Ocio
+2026-10-01
+2026-06-11
+C
+ID05
+Movil segunda mano
+Con algun detalle menor
+Hogar
+2026-02-14
+2026-10-01
+A
+id00
+Maleta cabina
+Buen estado general
+En venta
+2027-01-01
+2026-09-01
+LT
+A
+ID30
+Maleta cabina
+Buen estado general
+Compra
+2026-06-11
+2026-12-31
+LO
+2026-10-01
+A
+A
+Libro usado
+Entrega en mano
+Hogar
+2026-10-10
+2024-01-01
+EC
+En venta
+C
+ID100
+Bici de montana
+Casi nuevo poco uso
+Ocio
+2026-09-20
+2025-06-15
+LT
+LT
+LO
+2026-10-01
+A
+ID30
+Movil segunda mano
+Casi nuevo poco uso
+En venta
+2023-11-20
+2027-01-01
+O
+ID02
+C
+ID00
+Maleta cabina
+Buen estado general
+Hogar
+2026-10-01
+2026-12-31
+A
+ID2
+Libro usado
+Con algun detalle menor
+en venta
+2024-01-01
+2023-11-20
+EC
+en venta
+O
+ID02
+B
+ZZ
+O
+AA
+LT
+A
+AA
+Mesa grande roble
+Precio negociable
+Intercambio
+2026-10-10
+2023-11-20
+C
+ID00
+Silla paseo bebe
+Con algun detalle menor
+Hogar
+2026-09-01
+2023-11-20
+LC
+En venta
+P
+2026-09-20
+C
+ZZ
+Bici de montana
+Entrega en mano
+Regalo
+2026-10-10
+2026-03-05
+BC
+Ocio
+A
+ID00
+Libro usado
+Regalo incluido
+Compra
+2026-02-14
+2026-02-14
+LT
+LT
+C
+ID02
+Maleta cabina
+Varias unidades
+en venta
+2026-06-11
+2026-09-01
+C
+ID2
+Movil segunda mano
+Con algun detalle menor
+En venta
+2026-12-31
+2026-09-20
+P
+2026-09-01
+EC
+Regalo
+C
+A
+Maleta cabina
+Entrega en mano
+Compra
+2026-10-01
+2026-12-31
+P
+2026-06-11
+LC
+en venta
+BC
+Compra
+O
+ID07
+O
+ID07
+A
+ID10
+Libro usado
+Con algun detalle menor
+Ocio
+2026-09-01
+2026-03-05
+C
+ID05
+Libro usado
+Precio negociable
+En venta
+2026-09-01
+2026-12-31
+EC
+Ocio
+B
+id00
+C
+ID40
+Libro usado
+Precio negociable
+Intercambio
+2026-10-01
+2026-03-05
+LT
+LT
+A
+id00
+Sofa tres plazas
+Entrega en mano
+Ocio
+2025-06-15
+2024-01-01
+LC
+Hogar
+LT
+B
+ZZ
+LO
+2026-06-11
+A
+ID05
+Movil segunda mano
+Varias unidades
+Ocio
+2026-09-20
+2026-09-01
+LT
+LT
+B
+ID20
+A
+ID30
+Mesa grande roble
+Entrega en mano
+En venta
+2026-10-10
+2026-09-20
+E
+ID05
+EC
+Ocio
+LC
+en venta

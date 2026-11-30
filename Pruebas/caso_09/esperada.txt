@@ -1,0 +1,117 @@
+DESCONOCIDO: ID00
+CATEGORIA DESCONOCIDA: Intercambio
+DE CATEGORIA: Intercambio ---  --- 
+NO CAMBIADO: ID20
+DESCONOCIDO: ID05
+INTRODUCIDO: ID02:::Sofa tres plazas:::en venta:::Con algun detalle menor:::2026-10-01:::2024-01-01
+INTRODUCIDO: ID00:::Sofa tres plazas:::en venta:::Regalo incluido:::2026-09-20:::2026-09-20
+NO CAMBIADO: ID05
+INTRODUCIDO: ID01:::Movil segunda mano:::Regalo:::Precio negociable:::2026-09-01:::2026-03-05
+NO CAMBIADO: ID12
+CAMBIADO: ID00:::Libro usado:::En venta:::Varias unidades:::2026-06-11:::2026-06-11
+NO LOCALIZADO: ID10
+INTRODUCIDO: ID20:::Maleta cabina:::en venta:::Buen estado general:::2026-10-01:::2026-09-01
+NO CAMBIADO: ID100
+NO BORRADO: A
+ANTERIORES A: 2026-10-10 --- ID01:::ID00:::ID20:::ID02 --- 
+NO CAMBIADO: id00
+ANTERIORES A: 2026-03-05 ---  --- 
+EXISTENTE: ID20
+INTRODUCIDO: AA:::Sofa tres plazas:::en venta:::Varias unidades:::2026-09-01:::2026-10-10
+NO LOCALIZADO: ZZ
+NO PURGADOS: 2025-06-15
+NO INTRODUCIDO: ID01:::Mesa grande roble:::En venta:::Entrega en mano:::2026-09-01:::2026-09-20
+-----LISTADO: 5
+[ AA -de-> en venta ;;; Sofa tres plazas ] (2026-09-01) --- Varias unidades --- (2026-10-10)
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 5
+[ AA -de-> en venta ;;; Sofa tres plazas ] (2026-09-01) --- Varias unidades --- (2026-10-10)
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+EXISTENTE: ID02
+DESCONOCIDO: ID05
+DE CATEGORIA: Regalo --- ID01 --- 
+NO ELIMINADOS: Intercambio
+-----LISTADO: 5
+[ AA -de-> en venta ;;; Sofa tres plazas ] (2026-09-01) --- Varias unidades --- (2026-10-10)
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 5
+[ AA -de-> en venta ;;; Sofa tres plazas ] (2026-09-01) --- Varias unidades --- (2026-10-10)
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+BORRADO: AA
+-----LISTADO: 4
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 4
+[ ID00 -de-> En venta ;;; Libro usado ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+[ ID01 -de-> Regalo ;;; Movil segunda mano ] (2026-09-01) --- Precio negociable --- (2026-03-05)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+NO LOCALIZADO: ID05
+INTRODUCIDO: ID100:::Bici de montana:::Intercambio:::Buen estado general:::2024-01-01:::2026-06-11
+NO LOCALIZADO: id00
+CAMBIADO: ID00:::Mesa grande roble:::Regalo:::Precio negociable:::2026-12-31:::2026-09-20
+BORRADO: ID01
+DESCONOCIDO: ID30
+PURGADOS: 2026-02-14
+INTRODUCIDO: A:::Movil segunda mano:::en venta:::Varias unidades:::2027-01-01:::2026-06-11
+NO LOCALIZADO: ID30
+DESCONOCIDO: ID05
+CATEGORIA DESCONOCIDA: Compra
+INTRODUCIDO: ID12:::Bici de montana:::En venta:::Casi nuevo poco uso:::2026-06-11:::2026-06-11
+NO CAMBIADO: ID40
+-----LISTADO: 5
+[ A -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Varias unidades --- (2026-06-11)
+[ ID00 -de-> Regalo ;;; Mesa grande roble ] (2026-12-31) --- Precio negociable --- (2026-09-20)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID12 -de-> En venta ;;; Bici de montana ] (2026-06-11) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+-----LISTADO: 5
+[ A -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Varias unidades --- (2026-06-11)
+[ ID00 -de-> Regalo ;;; Mesa grande roble ] (2026-12-31) --- Precio negociable --- (2026-09-20)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID12 -de-> En venta ;;; Bici de montana ] (2026-06-11) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+DESCONOCIDO: ZZ
+NO LOCALIZADO: ID07
+INTRODUCIDO: AA:::Maleta cabina:::Compra:::Casi nuevo poco uso:::2026-10-10:::2024-01-01
+ANTERIORES A: 2026-06-11 ---  --- 
+-----LISTADO: 6
+[ A -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Varias unidades --- (2026-06-11)
+[ AA -de-> Compra ;;; Maleta cabina ] (2026-10-10) --- Casi nuevo poco uso --- (2024-01-01)
+[ ID00 -de-> Regalo ;;; Mesa grande roble ] (2026-12-31) --- Precio negociable --- (2026-09-20)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID12 -de-> En venta ;;; Bici de montana ] (2026-06-11) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----
+NO CAMBIADO: ID10
+LOCALIZADO: A:::Movil segunda mano:::en venta:::Varias unidades:::2027-01-01:::2026-06-11
+-----LISTADO: 6
+[ A -de-> en venta ;;; Movil segunda mano ] (2027-01-01) --- Varias unidades --- (2026-06-11)
+[ AA -de-> Compra ;;; Maleta cabina ] (2026-10-10) --- Casi nuevo poco uso --- (2024-01-01)
+[ ID00 -de-> Regalo ;;; Mesa grande roble ] (2026-12-31) --- Precio negociable --- (2026-09-20)
+[ ID02 -de-> en venta ;;; Sofa tres plazas ] (2026-10-01) --- Con algun detalle menor --- (2024-01-01)
+[ ID12 -de-> En venta ;;; Bici de montana ] (2026-06-11) --- Casi nuevo poco uso --- (2026-06-11)
+[ ID20 -de-> en venta ;;; Maleta cabina ] (2026-10-01) --- Buen estado general --- (2026-09-01)
+-----

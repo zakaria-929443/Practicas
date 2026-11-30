@@ -1,0 +1,74 @@
+ANTERIORES A: 2026-10-01 ---  --- 
+NO CAMBIADO: ID02
+NO PURGADOS: 2026-06-11
+-----LISTADO: 0
+-----
+NO PURGADOS: 2027-01-01
+CATEGORIA DESCONOCIDA: En venta
+NO CAMBIADO: ID00
+INTRODUCIDO: ID40:::Movil segunda mano:::Hogar:::Regalo incluido:::2026-09-01:::2026-10-10
+-----LISTADO: 1
+[ ID40 -de-> Hogar ;;; Movil segunda mano ] (2026-09-01) --- Regalo incluido --- (2026-10-10)
+-----
+ANTERIORES A: 2025-06-15 ---  --- 
+INTRODUCIDO: A:::Maleta cabina:::Hogar:::Varias unidades:::2025-06-15:::2026-09-20
+-----LISTADO: 2
+[ A -de-> Hogar ;;; Maleta cabina ] (2025-06-15) --- Varias unidades --- (2026-09-20)
+[ ID40 -de-> Hogar ;;; Movil segunda mano ] (2026-09-01) --- Regalo incluido --- (2026-10-10)
+-----
+NO CAMBIADO: ID00
+INTRODUCIDO: ZZ:::Sofa tres plazas:::Hogar:::Varias unidades:::2026-06-11:::2023-11-20
+CAMBIADO: A:::Maleta cabina:::Compra:::Regalo incluido:::2026-09-20:::2026-12-31
+NO CAMBIADO: ID10
+NO INTRODUCIDO: ID40:::Mesa grande roble:::Compra:::Casi nuevo poco uso:::2026-10-10:::2023-11-20
+ANTERIORES A: 2027-01-01 --- A:::ZZ:::ID40 --- 
+ANTERIORES A: 2026-02-14 ---  --- 
+-----LISTADO: 3
+[ A -de-> Compra ;;; Maleta cabina ] (2026-09-20) --- Regalo incluido --- (2026-12-31)
+[ ID40 -de-> Hogar ;;; Movil segunda mano ] (2026-09-01) --- Regalo incluido --- (2026-10-10)
+[ ZZ -de-> Hogar ;;; Sofa tres plazas ] (2026-06-11) --- Varias unidades --- (2023-11-20)
+-----
+DE CATEGORIA: en venta ---  --- 
+-----LISTADO: 3
+[ A -de-> Compra ;;; Maleta cabina ] (2026-09-20) --- Regalo incluido --- (2026-12-31)
+[ ID40 -de-> Hogar ;;; Movil segunda mano ] (2026-09-01) --- Regalo incluido --- (2026-10-10)
+[ ZZ -de-> Hogar ;;; Sofa tres plazas ] (2026-06-11) --- Varias unidades --- (2023-11-20)
+-----
+CAMBIADO: ID40:::Maleta cabina:::Intercambio:::Precio negociable:::2026-06-11:::2027-01-01
+DESCONOCIDO: ID100
+INTRODUCIDO: ID02:::Sofa tres plazas:::Compra:::Casi nuevo poco uso:::2025-06-15:::2026-12-31
+PURGADOS: 2026-12-31
+INTRODUCIDO: ID12:::Silla paseo bebe:::en venta:::Con algun detalle menor:::2026-02-14:::2027-01-01
+NO ELIMINADOS: Ocio
+ANTERIORES A: 2025-06-15 ---  --- 
+NO ELIMINADOS: Compra
+NO CAMBIADO: ID01
+DE CATEGORIA: Hogar ---  --- 
+INTRODUCIDO: ID10:::Mesa grande roble:::Hogar:::Entrega en mano:::2023-11-20:::2026-06-11
+-----LISTADO: 2
+[ ID10 -de-> Hogar ;;; Mesa grande roble ] (2023-11-20) --- Entrega en mano --- (2026-06-11)
+[ ID12 -de-> en venta ;;; Silla paseo bebe ] (2026-02-14) --- Con algun detalle menor --- (2027-01-01)
+-----
+PURGADOS: 2026-09-20
+NO ELIMINADOS: Compra
+-----LISTADO: 0
+-----
+CATEGORIA DESCONOCIDA: Hogar
+INTRODUCIDO: ID02:::Silla paseo bebe:::Hogar:::Varias unidades:::2026-03-05:::2026-03-05
+DE CATEGORIA: Ocio ---  --- 
+NO PURGADOS: 2026-02-14
+NO LOCALIZADO: ID07
+CATEGORIA DESCONOCIDA: Ocio
+DE CATEGORIA: En venta ---  --- 
+ANTERIORES A: 2026-06-11 --- ID02 --- 
+INTRODUCIDO: ID2:::Libro usado:::En venta:::Precio negociable:::2024-01-01:::2026-10-10
+CATEGORIA CONOCIDA: En venta
+NO BORRADO: ID07
+NO LOCALIZADO: AA
+ANTERIORES A: 2026-10-10 --- ID2:::ID02 --- 
+ELIMINADOS: En venta
+INTRODUCIDO: ID20:::Mesa grande roble:::Ocio:::Regalo incluido:::2026-10-10:::2024-01-01
+NO PURGADOS: 2023-11-20
+NO LOCALIZADO: ID30
+NO CAMBIADO: AA
+CATEGORIA DESCONOCIDA: Compra

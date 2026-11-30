@@ -1,0 +1,93 @@
+DESCONOCIDO: ID30
+INTRODUCIDO: ID12:::Bici de montana:::Intercambio:::Entrega en mano:::2025-06-15:::2026-02-14
+ANTERIORES A: 2026-09-01 --- ID12 --- 
+DE CATEGORIA: Compra ---  --- 
+NO ELIMINADOS: Ocio
+DESCONOCIDO: id00
+DE CATEGORIA: Regalo ---  --- 
+CATEGORIA DESCONOCIDA: Ocio
+NO CAMBIADO: A
+NO LOCALIZADO: AA
+INTRODUCIDO: ID30:::Maleta cabina:::En venta:::Con algun detalle menor:::2027-01-01:::2024-01-01
+DESCONOCIDO: ID07
+DESCONOCIDO: ID100
+INTRODUCIDO: ID2:::Maleta cabina:::Ocio:::Casi nuevo poco uso:::2026-06-11:::2027-01-01
+INTRODUCIDO: id00:::Mesa grande roble:::Intercambio:::Varias unidades:::2026-12-31:::2025-06-15
+NO CAMBIADO: ID00
+NO BORRADO: ID40
+NO INTRODUCIDO: ID30:::Maleta cabina:::En venta:::Entrega en mano:::2027-01-01:::2026-12-31
+NO LOCALIZADO: ID100
+-----LISTADO: 4
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ ID30 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+INTRODUCIDO: ID00:::Movil segunda mano:::En venta:::Regalo incluido:::2026-09-20:::2024-01-01
+NO ELIMINADOS: Hogar
+INTRODUCIDO: ID05:::Mesa grande roble:::en venta:::Varias unidades:::2026-10-01:::2026-09-20
+-----LISTADO: 6
+[ ID00 -de-> En venta ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2024-01-01)
+[ ID05 -de-> en venta ;;; Mesa grande roble ] (2026-10-01) --- Varias unidades --- (2026-09-20)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ ID30 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+NO PURGADOS: 2024-01-01
+ANTERIORES A: 2026-03-05 --- ID12 --- 
+NO CAMBIADO: ID07
+-----LISTADO: 6
+[ ID00 -de-> En venta ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2024-01-01)
+[ ID05 -de-> en venta ;;; Mesa grande roble ] (2026-10-01) --- Varias unidades --- (2026-09-20)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ ID30 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+EXISTENTE: ID12
+CATEGORIA CONOCIDA: Intercambio
+NO CAMBIADO: ID02
+-----LISTADO: 6
+[ ID00 -de-> En venta ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2024-01-01)
+[ ID05 -de-> en venta ;;; Mesa grande roble ] (2026-10-01) --- Varias unidades --- (2026-09-20)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ ID30 -de-> En venta ;;; Maleta cabina ] (2027-01-01) --- Con algun detalle menor --- (2024-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+DE CATEGORIA: En venta --- ID00:::ID30 --- 
+NO CAMBIADO: ID01
+NO INTRODUCIDO: ID00:::Movil segunda mano:::Intercambio:::Regalo incluido:::2024-01-01:::2026-10-01
+NO CAMBIADO: AA
+ELIMINADOS: en venta
+NO INTRODUCIDO: ID12:::Silla paseo bebe:::en venta:::Precio negociable:::2026-09-20:::2026-03-05
+ELIMINADOS: En venta
+CATEGORIA CONOCIDA: Intercambio
+NO CAMBIADO: ID05
+-----LISTADO: 3
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+INTRODUCIDO: ID07:::Silla paseo bebe:::Ocio:::Precio negociable:::2026-06-11:::2026-03-05
+NO CAMBIADO: AA
+NO BORRADO: AA
+NO INTRODUCIDO: ID07:::Maleta cabina:::Intercambio:::Casi nuevo poco uso:::2024-01-01:::2023-11-20
+-----LISTADO: 4
+[ ID07 -de-> Ocio ;;; Silla paseo bebe ] (2026-06-11) --- Precio negociable --- (2026-03-05)
+[ ID12 -de-> Intercambio ;;; Bici de montana ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+[ ID2 -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Casi nuevo poco uso --- (2027-01-01)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+PURGADOS: 2026-09-01
+INTRODUCIDO: ID01:::Sofa tres plazas:::Hogar:::Entrega en mano:::2026-10-10:::2023-11-20
+INTRODUCIDO: A:::Libro usado:::Compra:::Casi nuevo poco uso:::2026-06-11:::2026-12-31
+NO CAMBIADO: ID2
+NO INTRODUCIDO: ID01:::Movil segunda mano:::En venta:::Entrega en mano:::2027-01-01:::2026-10-01
+-----LISTADO: 3
+[ A -de-> Compra ;;; Libro usado ] (2026-06-11) --- Casi nuevo poco uso --- (2026-12-31)
+[ ID01 -de-> Hogar ;;; Sofa tres plazas ] (2026-10-10) --- Entrega en mano --- (2023-11-20)
+[ id00 -de-> Intercambio ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2025-06-15)
+-----
+INTRODUCIDO: ID2:::Mesa grande roble:::Hogar:::Entrega en mano:::2024-01-01:::2026-03-05

@@ -1,0 +1,75 @@
+NO LOCALIZADO: ID2
+NO PURGADOS: 2025-06-15
+NO CAMBIADO: ID30
+INTRODUCIDO: ID100:::Libro usado:::en venta:::Buen estado general:::2026-09-01:::2024-01-01
+INTRODUCIDO: ID30:::Bici de montana:::Ocio:::Regalo incluido:::2025-06-15:::2023-11-20
+DE CATEGORIA: En venta ---  --- 
+NO CAMBIADO: ZZ
+-----LISTADO: 2
+[ ID100 -de-> en venta ;;; Libro usado ] (2026-09-01) --- Buen estado general --- (2024-01-01)
+[ ID30 -de-> Ocio ;;; Bici de montana ] (2025-06-15) --- Regalo incluido --- (2023-11-20)
+-----
+INTRODUCIDO: ID05:::Maleta cabina:::Ocio:::Casi nuevo poco uso:::2026-09-01:::2024-01-01
+-----LISTADO: 3
+[ ID05 -de-> Ocio ;;; Maleta cabina ] (2026-09-01) --- Casi nuevo poco uso --- (2024-01-01)
+[ ID100 -de-> en venta ;;; Libro usado ] (2026-09-01) --- Buen estado general --- (2024-01-01)
+[ ID30 -de-> Ocio ;;; Bici de montana ] (2025-06-15) --- Regalo incluido --- (2023-11-20)
+-----
+INTRODUCIDO: ID00:::Movil segunda mano:::Compra:::Regalo incluido:::2026-10-10:::2026-03-05
+PURGADOS: 2026-09-20
+DESCONOCIDO: A
+INTRODUCIDO: ID02:::Mesa grande roble:::Compra:::Regalo incluido:::2023-11-20:::2026-06-11
+NO CAMBIADO: id00
+NO CAMBIADO: ID07
+DESCONOCIDO: ID40
+NO CAMBIADO: ID2
+NO BORRADO: ID100
+DESCONOCIDO: ID07
+DE CATEGORIA: Regalo ---  --- 
+DE CATEGORIA: Hogar ---  --- 
+DESCONOCIDO: ID2
+NO ELIMINADOS: en venta
+ANTERIORES A: 2026-09-20 --- ID02 --- 
+DE CATEGORIA: Regalo ---  --- 
+NO LOCALIZADO: ID05
+NO LOCALIZADO: id00
+PURGADOS: 2026-09-20
+NO CAMBIADO: ID02
+ANTERIORES A: 2026-12-31 --- ID00 --- 
+INTRODUCIDO: ID100:::Movil segunda mano:::en venta:::Varias unidades:::2026-03-05:::2023-11-20
+CATEGORIA DESCONOCIDA: Intercambio
+CATEGORIA DESCONOCIDA: Ocio
+INTRODUCIDO: ID20:::Sofa tres plazas:::Ocio:::Casi nuevo poco uso:::2026-10-10:::2026-12-31
+NO CAMBIADO: ID10
+NO LOCALIZADO: ID07
+NO LOCALIZADO: ID07
+DE CATEGORIA: Ocio --- ID20 --- 
+DE CATEGORIA: Compra --- ID00 --- 
+NO ELIMINADOS: Regalo
+NO ELIMINADOS: Intercambio
+-----LISTADO: 3
+[ ID00 -de-> Compra ;;; Movil segunda mano ] (2026-10-10) --- Regalo incluido --- (2026-03-05)
+[ ID100 -de-> en venta ;;; Movil segunda mano ] (2026-03-05) --- Varias unidades --- (2023-11-20)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-10) --- Casi nuevo poco uso --- (2026-12-31)
+-----
+ANTERIORES A: 2026-09-01 --- ID100 --- 
+-----LISTADO: 3
+[ ID00 -de-> Compra ;;; Movil segunda mano ] (2026-10-10) --- Regalo incluido --- (2026-03-05)
+[ ID100 -de-> en venta ;;; Movil segunda mano ] (2026-03-05) --- Varias unidades --- (2023-11-20)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-10) --- Casi nuevo poco uso --- (2026-12-31)
+-----
+CATEGORIA CONOCIDA: Ocio
+NO CAMBIADO: A
+DE CATEGORIA: En venta ---  --- 
+NO INTRODUCIDO: ID20:::Movil segunda mano:::en venta:::Buen estado general:::2026-03-05:::2026-06-11
+NO BORRADO: ID2
+DESCONOCIDO: ID02
+NO CAMBIADO: AA
+INTRODUCIDO: ID2:::Mesa grande roble:::Compra:::Regalo incluido:::2024-01-01:::2027-01-01
+NO CAMBIADO: AA
+-----LISTADO: 4
+[ ID00 -de-> Compra ;;; Movil segunda mano ] (2026-10-10) --- Regalo incluido --- (2026-03-05)
+[ ID100 -de-> en venta ;;; Movil segunda mano ] (2026-03-05) --- Varias unidades --- (2023-11-20)
+[ ID2 -de-> Compra ;;; Mesa grande roble ] (2024-01-01) --- Regalo incluido --- (2027-01-01)
+[ ID20 -de-> Ocio ;;; Sofa tres plazas ] (2026-10-10) --- Casi nuevo poco uso --- (2026-12-31)
+-----

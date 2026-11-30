@@ -1,0 +1,57 @@
+ANTERIORES A: 2024-01-01 ---  --- 
+NO LOCALIZADO: ZZ
+NO PURGADOS: 2026-09-01
+INTRODUCIDO: ID40:::Maleta cabina:::en venta:::Precio negociable:::2025-06-15:::2026-06-11
+DESCONOCIDO: ID20
+-----LISTADO: 1
+[ ID40 -de-> en venta ;;; Maleta cabina ] (2025-06-15) --- Precio negociable --- (2026-06-11)
+-----
+INTRODUCIDO: ID10:::Libro usado:::Compra:::Con algun detalle menor:::2023-11-20:::2026-10-01
+-----LISTADO: 2
+[ ID10 -de-> Compra ;;; Libro usado ] (2023-11-20) --- Con algun detalle menor --- (2026-10-01)
+[ ID40 -de-> en venta ;;; Maleta cabina ] (2025-06-15) --- Precio negociable --- (2026-06-11)
+-----
+-----LISTADO: 2
+[ ID10 -de-> Compra ;;; Libro usado ] (2023-11-20) --- Con algun detalle menor --- (2026-10-01)
+[ ID40 -de-> en venta ;;; Maleta cabina ] (2025-06-15) --- Precio negociable --- (2026-06-11)
+-----
+NO INTRODUCIDO: ID10:::Maleta cabina:::Intercambio:::Buen estado general:::2026-09-01:::2025-06-15
+PURGADOS: 2026-09-20
+ANTERIORES A: 2023-11-20 ---  --- 
+NO PURGADOS: 2026-10-01
+NO BORRADO: A
+INTRODUCIDO: ID00:::Mesa grande roble:::en venta:::Casi nuevo poco uso:::2026-10-10:::2026-02-14
+INTRODUCIDO: ID02:::Movil segunda mano:::En venta:::Buen estado general:::2023-11-20:::2026-10-01
+NO CAMBIADO: A
+CATEGORIA DESCONOCIDA: Ocio
+CATEGORIA CONOCIDA: En venta
+INTRODUCIDO: ID01:::Libro usado:::Ocio:::Entrega en mano:::2026-06-11:::2026-12-31
+LOCALIZADO: ID00:::Mesa grande roble:::en venta:::Casi nuevo poco uso:::2026-10-10:::2026-02-14
+ANTERIORES A: 2025-06-15 --- ID02 --- 
+PURGADOS: 2026-02-14
+BORRADO: ID00
+NO PURGADOS: 2026-06-11
+NO CAMBIADO: ID10
+-----LISTADO: 1
+[ ID01 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Entrega en mano --- (2026-12-31)
+-----
+CAMBIADO: ID01:::Mesa grande roble:::Ocio:::Regalo incluido:::2027-01-01:::2026-10-10
+INTRODUCIDO: id00:::Silla paseo bebe:::En venta:::Buen estado general:::2026-12-31:::2026-12-31
+CAMBIADO: id00:::Silla paseo bebe:::Regalo:::Con algun detalle menor:::2026-02-14:::2026-10-10
+NO BORRADO: ID40
+INTRODUCIDO: ID100:::Sofa tres plazas:::En venta:::Regalo incluido:::2024-01-01:::2024-01-01
+PURGADOS: 2026-06-11
+NO CAMBIADO: ID40
+-----LISTADO: 1
+[ ID01 -de-> Ocio ;;; Mesa grande roble ] (2027-01-01) --- Regalo incluido --- (2026-10-10)
+-----
+NO CAMBIADO: ID05
+INTRODUCIDO: ID20:::Maleta cabina:::Compra:::Casi nuevo poco uso:::2025-06-15:::2026-09-20
+INTRODUCIDO: ID10:::Mesa grande roble:::Intercambio:::Varias unidades:::2026-09-20:::2023-11-20
+NO LOCALIZADO: ID30
+ANTERIORES A: 2024-01-01 ---  --- 
+NO CAMBIADO: ID05
+CATEGORIA DESCONOCIDA: Hogar
+INTRODUCIDO: ID07:::Movil segunda mano:::en venta:::Precio negociable:::2026-10-01:::2026-09-01
+NO ELIMINADOS: En venta
+INTRODUCIDO: ID100:::Libro usado:::Hogar:::Regalo incluido:::2025-06-15:::2023-11-20

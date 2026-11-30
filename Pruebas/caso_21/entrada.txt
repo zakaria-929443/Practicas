@@ -1,0 +1,213 @@
+B
+ID2
+A
+ID01
+Movil segunda mano
+Entrega en mano
+Compra
+2027-01-01
+2026-10-01
+A
+ID07
+Movil segunda mano
+Buen estado general
+En venta
+2025-06-15
+2026-12-31
+B
+ID30
+A
+ID10
+Sofa tres plazas
+Entrega en mano
+en venta
+2024-01-01
+2027-01-01
+A
+ID01
+Silla paseo bebe
+Varias unidades
+Ocio
+2026-03-05
+2026-09-01
+B
+ID10
+A
+ID100
+Maleta cabina
+Precio negociable
+Compra
+2026-10-01
+2027-01-01
+EC
+En venta
+LC
+en venta
+LC
+Compra
+LT
+EC
+Compra
+E
+ID07
+LT
+C
+ID05
+Libro usado
+Buen estado general
+Compra
+2026-09-20
+2026-03-05
+LO
+2026-10-01
+A
+ID01
+Movil segunda mano
+Varias unidades
+Intercambio
+2026-06-11
+2026-03-05
+EC
+En venta
+BC
+Regalo
+LC
+Hogar
+A
+A
+Libro usado
+Buen estado general
+Hogar
+2026-09-20
+2026-10-10
+LC
+Compra
+B
+ID05
+O
+A
+LT
+A
+ID2
+Libro usado
+Entrega en mano
+Hogar
+2026-09-01
+2026-10-01
+LT
+A
+ID100
+Movil segunda mano
+Buen estado general
+Ocio
+2026-09-20
+2026-02-14
+C
+ID01
+Silla paseo bebe
+Entrega en mano
+Regalo
+2023-11-20
+2026-02-14
+O
+ID01
+A
+ID100
+Bici de montana
+Casi nuevo poco uso
+Intercambio
+2026-06-11
+2026-09-20
+B
+AA
+C
+ID100
+Maleta cabina
+Entrega en mano
+en venta
+2026-06-11
+2025-06-15
+LT
+BC
+Ocio
+B
+ID30
+A
+ZZ
+Silla paseo bebe
+Buen estado general
+Regalo
+2026-10-10
+2026-03-05
+LO
+2026-10-01
+A
+id00
+Movil segunda mano
+Con algun detalle menor
+Intercambio
+2023-11-20
+2023-11-20
+LO
+2026-12-31
+C
+AA
+Bici de montana
+Con algun detalle menor
+Intercambio
+2026-03-05
+2026-10-10
+B
+ID30
+C
+AA
+Sofa tres plazas
+Varias unidades
+Regalo
+2026-09-01
+2026-12-31
+EC
+Hogar
+C
+ID12
+Bici de montana
+Con algun detalle menor
+Compra
+2024-01-01
+2026-12-31
+LT
+C
+A
+Silla paseo bebe
+Entrega en mano
+Intercambio
+2026-06-11
+2023-11-20
+A
+ID01
+Bici de montana
+Regalo incluido
+Compra
+2024-01-01
+2024-01-01
+A
+ZZ
+Movil segunda mano
+Entrega en mano
+Compra
+2024-01-01
+2026-09-01
+C
+ID00
+Movil segunda mano
+Varias unidades
+Ocio
+2026-10-10
+2025-06-15
+A
+ID12
+Maleta cabina
+Regalo incluido
+Ocio
+2027-01-01
+2026-03-05

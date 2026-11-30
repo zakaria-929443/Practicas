@@ -1,0 +1,95 @@
+-----LISTADO: 0
+-----
+NO CAMBIADO: ID30
+NO PURGADOS: 2026-09-01
+NO BORRADO: ID07
+INTRODUCIDO: ID00:::Maleta cabina:::Hogar:::Entrega en mano:::2026-10-10:::2026-09-20
+CATEGORIA DESCONOCIDA: En venta
+INTRODUCIDO: ID07:::Movil segunda mano:::Intercambio:::Precio negociable:::2026-06-11:::2026-12-31
+ELIMINADOS: Intercambio
+-----LISTADO: 1
+[ ID00 -de-> Hogar ;;; Maleta cabina ] (2026-10-10) --- Entrega en mano --- (2026-09-20)
+-----
+NO CAMBIADO: ID30
+NO CAMBIADO: ID30
+INTRODUCIDO: ID12:::Bici de montana:::Hogar:::Buen estado general:::2027-01-01:::2026-10-10
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Maleta cabina ] (2026-10-10) --- Entrega en mano --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+-----
+NO LOCALIZADO: ID30
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Maleta cabina ] (2026-10-10) --- Entrega en mano --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+-----
+CATEGORIA DESCONOCIDA: Compra
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Maleta cabina ] (2026-10-10) --- Entrega en mano --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+-----
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Maleta cabina ] (2026-10-10) --- Entrega en mano --- (2026-09-20)
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+-----
+NO INTRODUCIDO: ID12:::Maleta cabina:::Compra:::Con algun detalle menor:::2026-03-05:::2026-10-10
+ANTERIORES A: 2026-06-11 ---  --- 
+NO LOCALIZADO: ID02
+INTRODUCIDO: ID40:::Mesa grande roble:::En venta:::Con algun detalle menor:::2026-10-10:::2026-10-10
+DE CATEGORIA: Regalo ---  --- 
+NO PURGADOS: 2026-09-20
+PURGADOS: 2026-12-31
+DESCONOCIDO: ID10
+NO CAMBIADO: ID40
+NO CAMBIADO: ID01
+INTRODUCIDO: ID20:::Mesa grande roble:::Regalo:::Precio negociable:::2026-10-01:::2026-10-01
+-----LISTADO: 2
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+[ ID20 -de-> Regalo ;;; Mesa grande roble ] (2026-10-01) --- Precio negociable --- (2026-10-01)
+-----
+DESCONOCIDO: ID02
+CATEGORIA DESCONOCIDA: Ocio
+CAMBIADO: ID20:::Sofa tres plazas:::En venta:::Buen estado general:::2027-01-01:::2026-03-05
+-----LISTADO: 2
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+[ ID20 -de-> En venta ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-03-05)
+-----
+INTRODUCIDO: ID2:::Libro usado:::Intercambio:::Con algun detalle menor:::2026-06-11:::2026-03-05
+-----LISTADO: 3
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+[ ID2 -de-> Intercambio ;;; Libro usado ] (2026-06-11) --- Con algun detalle menor --- (2026-03-05)
+[ ID20 -de-> En venta ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-03-05)
+-----
+NO BORRADO: ID100
+NO BORRADO: ID07
+DESCONOCIDO: ID100
+ANTERIORES A: 2026-10-01 --- ID2 --- 
+NO PURGADOS: 2026-02-14
+ANTERIORES A: 2026-09-01 --- ID2 --- 
+-----LISTADO: 3
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+[ ID2 -de-> Intercambio ;;; Libro usado ] (2026-06-11) --- Con algun detalle menor --- (2026-03-05)
+[ ID20 -de-> En venta ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-03-05)
+-----
+INTRODUCIDO: ID10:::Bici de montana:::Hogar:::Regalo incluido:::2024-01-01:::2026-06-11
+NO ELIMINADOS: Compra
+PURGADOS: 2026-03-05
+NO BORRADO: ID40
+PURGADOS: 2026-10-10
+-----LISTADO: 2
+[ ID12 -de-> Hogar ;;; Bici de montana ] (2027-01-01) --- Buen estado general --- (2026-10-10)
+[ ID20 -de-> En venta ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-03-05)
+-----
+CATEGORIA CONOCIDA: En venta
+NO BORRADO: AA
+NO PURGADOS: 2027-01-01
+DESCONOCIDO: ID10
+ANTERIORES A: 2026-09-01 ---  --- 
+INTRODUCIDO: ZZ:::Sofa tres plazas:::En venta:::Varias unidades:::2026-10-10:::2026-03-05
+DESCONOCIDO: ID2
+NO PURGADOS: 2025-06-15
+CAMBIADO: ID12:::Bici de montana:::en venta:::Buen estado general:::2024-01-01:::2026-06-11
+-----LISTADO: 3
+[ ID12 -de-> en venta ;;; Bici de montana ] (2024-01-01) --- Buen estado general --- (2026-06-11)
+[ ID20 -de-> En venta ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-03-05)
+[ ZZ -de-> En venta ;;; Sofa tres plazas ] (2026-10-10) --- Varias unidades --- (2026-03-05)
+-----

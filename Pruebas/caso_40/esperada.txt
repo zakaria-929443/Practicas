@@ -1,0 +1,103 @@
+NO CAMBIADO: ID10
+NO ELIMINADOS: Regalo
+NO ELIMINADOS: Compra
+NO CAMBIADO: A
+CATEGORIA DESCONOCIDA: Hogar
+-----LISTADO: 0
+-----
+NO PURGADOS: 2026-10-01
+NO CAMBIADO: ID20
+NO ELIMINADOS: Ocio
+INTRODUCIDO: ID05:::Mesa grande roble:::Hogar:::Precio negociable:::2025-06-15:::2026-09-20
+ANTERIORES A: 2027-01-01 --- ID05 --- 
+-----LISTADO: 1
+[ ID05 -de-> Hogar ;;; Mesa grande roble ] (2025-06-15) --- Precio negociable --- (2026-09-20)
+-----
+-----LISTADO: 1
+[ ID05 -de-> Hogar ;;; Mesa grande roble ] (2025-06-15) --- Precio negociable --- (2026-09-20)
+-----
+DESCONOCIDO: ID01
+-----LISTADO: 1
+[ ID05 -de-> Hogar ;;; Mesa grande roble ] (2025-06-15) --- Precio negociable --- (2026-09-20)
+-----
+DE CATEGORIA: En venta ---  --- 
+NO CAMBIADO: ZZ
+ANTERIORES A: 2026-09-01 --- ID05 --- 
+-----LISTADO: 1
+[ ID05 -de-> Hogar ;;; Mesa grande roble ] (2025-06-15) --- Precio negociable --- (2026-09-20)
+-----
+DESCONOCIDO: ID40
+PURGADOS: 2026-12-31
+DESCONOCIDO: ID40
+-----LISTADO: 0
+-----
+DE CATEGORIA: En venta ---  --- 
+NO CAMBIADO: ID02
+NO CAMBIADO: ID01
+DESCONOCIDO: ID02
+NO CAMBIADO: ID30
+INTRODUCIDO: ID10:::Maleta cabina:::Ocio:::Entrega en mano:::2024-01-01:::2023-11-20
+DE CATEGORIA: Hogar ---  --- 
+DE CATEGORIA: En venta ---  --- 
+-----LISTADO: 1
+[ ID10 -de-> Ocio ;;; Maleta cabina ] (2024-01-01) --- Entrega en mano --- (2023-11-20)
+-----
+NO CAMBIADO: id00
+INTRODUCIDO: ID07:::Sofa tres plazas:::Compra:::Con algun detalle menor:::2026-02-14:::2025-06-15
+-----LISTADO: 2
+[ ID07 -de-> Compra ;;; Sofa tres plazas ] (2026-02-14) --- Con algun detalle menor --- (2025-06-15)
+[ ID10 -de-> Ocio ;;; Maleta cabina ] (2024-01-01) --- Entrega en mano --- (2023-11-20)
+-----
+PURGADOS: 2026-10-01
+INTRODUCIDO: ID05:::Silla paseo bebe:::En venta:::Precio negociable:::2026-10-01:::2026-10-10
+NO BORRADO: ID02
+INTRODUCIDO: ZZ:::Maleta cabina:::Compra:::Precio negociable:::2026-10-10:::2026-10-10
+CATEGORIA DESCONOCIDA: Intercambio
+-----LISTADO: 2
+[ ID05 -de-> En venta ;;; Silla paseo bebe ] (2026-10-01) --- Precio negociable --- (2026-10-10)
+[ ZZ -de-> Compra ;;; Maleta cabina ] (2026-10-10) --- Precio negociable --- (2026-10-10)
+-----
+ANTERIORES A: 2026-09-01 ---  --- 
+ELIMINADOS: Compra
+-----LISTADO: 1
+[ ID05 -de-> En venta ;;; Silla paseo bebe ] (2026-10-01) --- Precio negociable --- (2026-10-10)
+-----
+-----LISTADO: 1
+[ ID05 -de-> En venta ;;; Silla paseo bebe ] (2026-10-01) --- Precio negociable --- (2026-10-10)
+-----
+EXISTENTE: ID05
+NO CAMBIADO: ID2
+INTRODUCIDO: ID07:::Movil segunda mano:::Ocio:::Regalo incluido:::2027-01-01:::2026-03-05
+INTRODUCIDO: ID2:::Maleta cabina:::Intercambio:::Varias unidades:::2027-01-01:::2025-06-15
+NO BORRADO: ID00
+-----LISTADO: 3
+[ ID05 -de-> En venta ;;; Silla paseo bebe ] (2026-10-01) --- Precio negociable --- (2026-10-10)
+[ ID07 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Regalo incluido --- (2026-03-05)
+[ ID2 -de-> Intercambio ;;; Maleta cabina ] (2027-01-01) --- Varias unidades --- (2025-06-15)
+-----
+-----LISTADO: 3
+[ ID05 -de-> En venta ;;; Silla paseo bebe ] (2026-10-01) --- Precio negociable --- (2026-10-10)
+[ ID07 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Regalo incluido --- (2026-03-05)
+[ ID2 -de-> Intercambio ;;; Maleta cabina ] (2027-01-01) --- Varias unidades --- (2025-06-15)
+-----
+NO CAMBIADO: ID40
+CATEGORIA DESCONOCIDA: Hogar
+NO BORRADO: ID01
+CATEGORIA DESCONOCIDA: Compra
+NO INTRODUCIDO: ID07:::Libro usado:::Regalo:::Entrega en mano:::2026-02-14:::2026-03-05
+PURGADOS: 2027-01-01
+DE CATEGORIA: Compra ---  --- 
+INTRODUCIDO: AA:::Sofa tres plazas:::en venta:::Entrega en mano:::2026-03-05:::2026-09-01
+NO INTRODUCIDO: ID07:::Libro usado:::Intercambio:::Precio negociable:::2023-11-20:::2026-10-10
+DESCONOCIDO: ID40
+NO CAMBIADO: ID12
+NO CAMBIADO: ID30
+INTRODUCIDO: ID00:::Silla paseo bebe:::Regalo:::Varias unidades:::2026-10-10:::2023-11-20
+NO INTRODUCIDO: ID00:::Maleta cabina:::Compra:::Buen estado general:::2026-02-14:::2026-03-05
+ELIMINADOS: en venta
+LOCALIZADO: ID2:::Maleta cabina:::Intercambio:::Varias unidades:::2027-01-01:::2025-06-15
+-----LISTADO: 3
+[ ID00 -de-> Regalo ;;; Silla paseo bebe ] (2026-10-10) --- Varias unidades --- (2023-11-20)
+[ ID07 -de-> Ocio ;;; Movil segunda mano ] (2027-01-01) --- Regalo incluido --- (2026-03-05)
+[ ID2 -de-> Intercambio ;;; Maleta cabina ] (2027-01-01) --- Varias unidades --- (2025-06-15)
+-----

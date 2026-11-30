@@ -1,0 +1,55 @@
+NO LOCALIZADO: ID02
+INTRODUCIDO: A:::Mesa grande roble:::Hogar:::Precio negociable:::2023-11-20:::2026-09-20
+EXISTENTE: A
+-----LISTADO: 1
+[ A -de-> Hogar ;;; Mesa grande roble ] (2023-11-20) --- Precio negociable --- (2026-09-20)
+-----
+INTRODUCIDO: AA:::Libro usado:::Hogar:::Casi nuevo poco uso:::2026-10-10:::2026-09-20
+NO BORRADO: ID01
+ANTERIORES A: 2026-12-31 --- AA:::A --- 
+INTRODUCIDO: ID40:::Libro usado:::Compra:::Casi nuevo poco uso:::2025-06-15:::2024-01-01
+INTRODUCIDO: ID02:::Maleta cabina:::Regalo:::Casi nuevo poco uso:::2026-10-10:::2023-11-20
+CATEGORIA DESCONOCIDA: Ocio
+NO INTRODUCIDO: ID40:::Silla paseo bebe:::Ocio:::Precio negociable:::2025-06-15:::2026-09-20
+NO CAMBIADO: ID20
+DE CATEGORIA: Hogar --- A:::AA --- 
+INTRODUCIDO: ID12:::Libro usado:::Ocio:::Casi nuevo poco uso:::2026-09-01:::2025-06-15
+-----LISTADO: 5
+[ A -de-> Hogar ;;; Mesa grande roble ] (2023-11-20) --- Precio negociable --- (2026-09-20)
+[ AA -de-> Hogar ;;; Libro usado ] (2026-10-10) --- Casi nuevo poco uso --- (2026-09-20)
+[ ID02 -de-> Regalo ;;; Maleta cabina ] (2026-10-10) --- Casi nuevo poco uso --- (2023-11-20)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-09-01) --- Casi nuevo poco uso --- (2025-06-15)
+[ ID40 -de-> Compra ;;; Libro usado ] (2025-06-15) --- Casi nuevo poco uso --- (2024-01-01)
+-----
+INTRODUCIDO: ID05:::Silla paseo bebe:::Regalo:::Buen estado general:::2026-09-01:::2027-01-01
+BORRADO: ID12
+PURGADOS: 2026-10-10
+NO CAMBIADO: ID30
+NO INTRODUCIDO: ID02:::Silla paseo bebe:::Hogar:::Casi nuevo poco uso:::2026-10-01:::2023-11-20
+BORRADO: AA
+DESCONOCIDO: ID100
+NO BORRADO: AA
+NO BORRADO: ID40
+ANTERIORES A: 2023-11-20 ---  --- 
+ANTERIORES A: 2024-01-01 ---  --- 
+INTRODUCIDO: id00:::Mesa grande roble:::Ocio:::Entrega en mano:::2026-12-31:::2026-12-31
+PURGADOS: 2026-12-31
+NO PURGADOS: 2026-12-31
+CATEGORIA CONOCIDA: Ocio
+ANTERIORES A: 2026-09-01 ---  --- 
+DESCONOCIDO: ID10
+NO CAMBIADO: ID20
+-----LISTADO: 1
+[ id00 -de-> Ocio ;;; Mesa grande roble ] (2026-12-31) --- Entrega en mano --- (2026-12-31)
+-----
+NO BORRADO: ID10
+NO BORRADO: ID20
+NO CAMBIADO: ID05
+INTRODUCIDO: ID40:::Silla paseo bebe:::En venta:::Varias unidades:::2026-12-31:::2025-06-15
+DE CATEGORIA: Ocio --- id00 --- 
+NO CAMBIADO: ID01
+INTRODUCIDO: ID01:::Libro usado:::Ocio:::Varias unidades:::2026-02-14:::2026-12-31
+INTRODUCIDO: ID05:::Sofa tres plazas:::Compra:::Varias unidades:::2026-06-11:::2026-09-01
+CAMBIADO: ID05:::Maleta cabina:::En venta:::Con algun detalle menor:::2026-10-10:::2026-09-01
+INTRODUCIDO: AA:::Silla paseo bebe:::Ocio:::Casi nuevo poco uso:::2026-03-05:::2026-10-10
+CATEGORIA DESCONOCIDA: en venta

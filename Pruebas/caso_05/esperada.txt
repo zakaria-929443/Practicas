@@ -1,0 +1,90 @@
+NO CAMBIADO: ZZ
+INTRODUCIDO: ID02:::Mesa grande roble:::Hogar:::Varias unidades:::2026-12-31:::2024-01-01
+NO CAMBIADO: ID01
+-----LISTADO: 1
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+-----
+-----LISTADO: 1
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+-----
+NO ELIMINADOS: Intercambio
+NO CAMBIADO: A
+NO BORRADO: ID05
+NO CAMBIADO: ID40
+NO CAMBIADO: id00
+DE CATEGORIA: Compra ---  --- 
+-----LISTADO: 1
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+-----
+CATEGORIA DESCONOCIDA: En venta
+NO BORRADO: ID2
+DESCONOCIDO: ID100
+INTRODUCIDO: ID20:::Silla paseo bebe:::Regalo:::Casi nuevo poco uso:::2026-12-31:::2026-02-14
+-----LISTADO: 2
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID20 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Casi nuevo poco uso --- (2026-02-14)
+-----
+NO CAMBIADO: ID30
+CATEGORIA DESCONOCIDA: Compra
+NO ELIMINADOS: Intercambio
+DESCONOCIDO: ID01
+-----LISTADO: 2
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID20 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Casi nuevo poco uso --- (2026-02-14)
+-----
+INTRODUCIDO: ID30:::Mesa grande roble:::Ocio:::Entrega en mano:::2025-06-15:::2026-02-14
+-----LISTADO: 3
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID20 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Casi nuevo poco uso --- (2026-02-14)
+[ ID30 -de-> Ocio ;;; Mesa grande roble ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+-----
+-----LISTADO: 3
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID20 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Casi nuevo poco uso --- (2026-02-14)
+[ ID30 -de-> Ocio ;;; Mesa grande roble ] (2025-06-15) --- Entrega en mano --- (2026-02-14)
+-----
+CATEGORIA CONOCIDA: Ocio
+DE CATEGORIA: Compra ---  --- 
+PURGADOS: 2026-03-05
+-----LISTADO: 2
+[ ID02 -de-> Hogar ;;; Mesa grande roble ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID20 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Casi nuevo poco uso --- (2026-02-14)
+-----
+CAMBIADO: ID02:::Maleta cabina:::Hogar:::Entrega en mano:::2026-09-20:::2026-03-05
+PURGADOS: 2027-01-01
+NO CAMBIADO: AA
+INTRODUCIDO: ID00:::Mesa grande roble:::Hogar:::Precio negociable:::2026-09-01:::2026-06-11
+INTRODUCIDO: ID02:::Silla paseo bebe:::en venta:::Buen estado general:::2023-11-20:::2026-10-10
+PURGADOS: 2026-02-14
+INTRODUCIDO: ID20:::Libro usado:::Ocio:::Precio negociable:::2026-10-10:::2026-10-10
+DE CATEGORIA: Compra ---  --- 
+DESCONOCIDO: ID40
+ELIMINADOS: Ocio
+INTRODUCIDO: ID20:::Mesa grande roble:::Intercambio:::Entrega en mano:::2025-06-15:::2026-10-10
+NO ELIMINADOS: En venta
+DESCONOCIDO: AA
+NO LOCALIZADO: A
+PURGADOS: 2026-02-14
+INTRODUCIDO: ID12:::Libro usado:::Intercambio:::Entrega en mano:::2027-01-01:::2024-01-01
+INTRODUCIDO: ID2:::Libro usado:::en venta:::Casi nuevo poco uso:::2026-02-14:::2026-10-10
+-----LISTADO: 3
+[ ID00 -de-> Hogar ;;; Mesa grande roble ] (2026-09-01) --- Precio negociable --- (2026-06-11)
+[ ID12 -de-> Intercambio ;;; Libro usado ] (2027-01-01) --- Entrega en mano --- (2024-01-01)
+[ ID2 -de-> en venta ;;; Libro usado ] (2026-02-14) --- Casi nuevo poco uso --- (2026-10-10)
+-----
+ANTERIORES A: 2026-10-10 --- ID2:::ID00 --- 
+NO BORRADO: ID02
+DESCONOCIDO: ID30
+NO INTRODUCIDO: ID2:::Mesa grande roble:::en venta:::Regalo incluido:::2026-09-01:::2024-01-01
+NO CAMBIADO: id00
+EXISTENTE: ID12
+DESCONOCIDO: ID100
+ANTERIORES A: 2026-10-01 --- ID2:::ID00 --- 
+PURGADOS: 2027-01-01
+CATEGORIA DESCONOCIDA: en venta
+-----LISTADO: 1
+[ ID12 -de-> Intercambio ;;; Libro usado ] (2027-01-01) --- Entrega en mano --- (2024-01-01)
+-----
+NO CAMBIADO: ID05
+NO CAMBIADO: id00
+INTRODUCIDO: ID10:::Bici de montana:::Compra:::Entrega en mano:::2026-09-20:::2026-09-01

@@ -1,0 +1,83 @@
+NO CAMBIADO: AA
+INTRODUCIDO: ID07:::Maleta cabina:::Intercambio:::Buen estado general:::2024-01-01:::2025-06-15
+INTRODUCIDO: ID100:::Bici de montana:::Intercambio:::Buen estado general:::2026-03-05:::2024-01-01
+-----LISTADO: 2
+[ ID07 -de-> Intercambio ;;; Maleta cabina ] (2024-01-01) --- Buen estado general --- (2025-06-15)
+[ ID100 -de-> Intercambio ;;; Bici de montana ] (2026-03-05) --- Buen estado general --- (2024-01-01)
+-----
+-----LISTADO: 2
+[ ID07 -de-> Intercambio ;;; Maleta cabina ] (2024-01-01) --- Buen estado general --- (2025-06-15)
+[ ID100 -de-> Intercambio ;;; Bici de montana ] (2026-03-05) --- Buen estado general --- (2024-01-01)
+-----
+NO CAMBIADO: ID12
+NO ELIMINADOS: Hogar
+NO CAMBIADO: ID00
+INTRODUCIDO: ID2:::Libro usado:::Intercambio:::Precio negociable:::2026-06-11:::2026-09-20
+CATEGORIA DESCONOCIDA: Hogar
+INTRODUCIDO: id00:::Silla paseo bebe:::Regalo:::Casi nuevo poco uso:::2026-10-01:::2026-09-20
+NO LOCALIZADO: ID05
+-----LISTADO: 4
+[ ID07 -de-> Intercambio ;;; Maleta cabina ] (2024-01-01) --- Buen estado general --- (2025-06-15)
+[ ID100 -de-> Intercambio ;;; Bici de montana ] (2026-03-05) --- Buen estado general --- (2024-01-01)
+[ ID2 -de-> Intercambio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+[ id00 -de-> Regalo ;;; Silla paseo bebe ] (2026-10-01) --- Casi nuevo poco uso --- (2026-09-20)
+-----
+NO LOCALIZADO: ID00
+ANTERIORES A: 2026-10-01 --- ID2:::ID100:::ID07 --- 
+DESCONOCIDO: ID10
+NO CAMBIADO: ID30
+DE CATEGORIA: En venta ---  --- 
+INTRODUCIDO: ID20:::Movil segunda mano:::Regalo:::Entrega en mano:::2026-03-05:::2026-06-11
+INTRODUCIDO: A:::Movil segunda mano:::Intercambio:::Entrega en mano:::2026-10-01:::2026-06-11
+PURGADOS: 2026-12-31
+-----LISTADO: 0
+-----
+ANTERIORES A: 2026-10-10 ---  --- 
+NO PURGADOS: 2026-06-11
+NO PURGADOS: 2026-02-14
+DESCONOCIDO: ID10
+INTRODUCIDO: ID12:::Sofa tres plazas:::Intercambio:::Buen estado general:::2024-01-01:::2026-06-11
+NO LOCALIZADO: ID00
+PURGADOS: 2027-01-01
+-----LISTADO: 0
+-----
+NO CAMBIADO: ID40
+ANTERIORES A: 2027-01-01 ---  --- 
+INTRODUCIDO: ID01:::Sofa tres plazas:::en venta:::Con algun detalle menor:::2024-01-01:::2026-03-05
+NO CAMBIADO: ID10
+DE CATEGORIA: Intercambio ---  --- 
+ELIMINADOS: en venta
+INTRODUCIDO: ID10:::Maleta cabina:::Ocio:::Precio negociable:::2025-06-15:::2026-10-01
+ELIMINADOS: Ocio
+-----LISTADO: 0
+-----
+INTRODUCIDO: ID12:::Sofa tres plazas:::Ocio:::Casi nuevo poco uso:::2024-01-01:::2026-06-11
+NO ELIMINADOS: Regalo
+DESCONOCIDO: ID10
+NO ELIMINADOS: En venta
+ANTERIORES A: 2027-01-01 --- ID12 --- 
+INTRODUCIDO: id00:::Libro usado:::Hogar:::Con algun detalle menor:::2026-09-20:::2026-10-10
+NO BORRADO: ID2
+DESCONOCIDO: ID20
+NO CAMBIADO: ID20
+INTRODUCIDO: ID00:::Mesa grande roble:::En venta:::Varias unidades:::2026-06-11:::2026-12-31
+INTRODUCIDO: ID20:::Libro usado:::Regalo:::Precio negociable:::2026-06-11:::2026-09-01
+LOCALIZADO: ID12:::Sofa tres plazas:::Ocio:::Casi nuevo poco uso:::2024-01-01:::2026-06-11
+NO CAMBIADO: ID05
+NO INTRODUCIDO: ID00:::Movil segunda mano:::Intercambio:::Casi nuevo poco uso:::2026-03-05:::2027-01-01
+INTRODUCIDO: ID05:::Silla paseo bebe:::Ocio:::Varias unidades:::2027-01-01:::2026-10-10
+INTRODUCIDO: ID30:::Mesa grande roble:::En venta:::Varias unidades:::2026-12-31:::2026-03-05
+CAMBIADO: ID12:::Mesa grande roble:::Compra:::Precio negociable:::2023-11-20:::2026-10-10
+BORRADO: ID30
+ANTERIORES A: 2027-01-01 --- ID00:::ID20:::id00:::ID12 --- 
+INTRODUCIDO: A:::Libro usado:::en venta:::Varias unidades:::2026-03-05:::2026-09-20
+NO INTRODUCIDO: ID05:::Silla paseo bebe:::Ocio:::Entrega en mano:::2026-02-14:::2023-11-20
+PURGADOS: 2024-01-01
+-----LISTADO: 5
+[ A -de-> en venta ;;; Libro usado ] (2026-03-05) --- Varias unidades --- (2026-09-20)
+[ ID00 -de-> En venta ;;; Mesa grande roble ] (2026-06-11) --- Varias unidades --- (2026-12-31)
+[ ID05 -de-> Ocio ;;; Silla paseo bebe ] (2027-01-01) --- Varias unidades --- (2026-10-10)
+[ ID20 -de-> Regalo ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-01)
+[ id00 -de-> Hogar ;;; Libro usado ] (2026-09-20) --- Con algun detalle menor --- (2026-10-10)
+-----
+ANTERIORES A: 2026-12-31 --- A:::ID00:::ID20:::id00 --- 

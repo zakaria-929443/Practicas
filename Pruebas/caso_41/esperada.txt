@@ -1,0 +1,69 @@
+NO BORRADO: ID01
+NO CAMBIADO: ID07
+DE CATEGORIA: Ocio ---  --- 
+INTRODUCIDO: ID2:::Bici de montana:::Hogar:::Varias unidades:::2026-12-31:::2026-09-01
+DE CATEGORIA: Compra ---  --- 
+NO ELIMINADOS: Intercambio
+-----LISTADO: 1
+[ ID2 -de-> Hogar ;;; Bici de montana ] (2026-12-31) --- Varias unidades --- (2026-09-01)
+-----
+-----LISTADO: 1
+[ ID2 -de-> Hogar ;;; Bici de montana ] (2026-12-31) --- Varias unidades --- (2026-09-01)
+-----
+INTRODUCIDO: ZZ:::Sofa tres plazas:::Hogar:::Varias unidades:::2026-06-11:::2026-06-11
+CATEGORIA DESCONOCIDA: Compra
+NO CAMBIADO: ID00
+NO CAMBIADO: ID07
+NO LOCALIZADO: ID30
+ANTERIORES A: 2026-12-31 --- ZZ --- 
+DE CATEGORIA: En venta ---  --- 
+NO INTRODUCIDO: ID2:::Sofa tres plazas:::En venta:::Precio negociable:::2026-03-05:::2026-10-10
+-----LISTADO: 2
+[ ID2 -de-> Hogar ;;; Bici de montana ] (2026-12-31) --- Varias unidades --- (2026-09-01)
+[ ZZ -de-> Hogar ;;; Sofa tres plazas ] (2026-06-11) --- Varias unidades --- (2026-06-11)
+-----
+CAMBIADO: ZZ:::Movil segunda mano:::en venta:::Buen estado general:::2026-09-01:::2026-03-05
+EXISTENTE: ZZ
+NO ELIMINADOS: Intercambio
+NO CAMBIADO: ID12
+NO PURGADOS: 2026-09-01
+NO PURGADOS: 2026-09-01
+NO INTRODUCIDO: ID2:::Libro usado:::en venta:::Buen estado general:::2024-01-01:::2026-12-31
+-----LISTADO: 2
+[ ID2 -de-> Hogar ;;; Bici de montana ] (2026-12-31) --- Varias unidades --- (2026-09-01)
+[ ZZ -de-> en venta ;;; Movil segunda mano ] (2026-09-01) --- Buen estado general --- (2026-03-05)
+-----
+DE CATEGORIA: en venta --- ZZ --- 
+DESCONOCIDO: ID10
+INTRODUCIDO: A:::Movil segunda mano:::Intercambio:::Con algun detalle menor:::2023-11-20:::2026-09-01
+EXISTENTE: ID2
+INTRODUCIDO: ID100:::Sofa tres plazas:::En venta:::Varias unidades:::2024-01-01:::2026-10-10
+INTRODUCIDO: ID05:::Maleta cabina:::Regalo:::Regalo incluido:::2026-02-14:::2026-03-05
+EXISTENTE: ID2
+INTRODUCIDO: ID20:::Movil segunda mano:::Hogar:::Entrega en mano:::2026-10-10:::2026-10-10
+PURGADOS: 2027-01-01
+NO CAMBIADO: ID00
+DESCONOCIDO: ID30
+NO PURGADOS: 2023-11-20
+NO LOCALIZADO: ID40
+INTRODUCIDO: ID2:::Mesa grande roble:::Hogar:::Casi nuevo poco uso:::2024-01-01:::2026-10-01
+INTRODUCIDO: ID12:::Sofa tres plazas:::en venta:::Varias unidades:::2026-06-11:::2026-10-10
+NO LOCALIZADO: ID01
+PURGADOS: 2025-06-15
+DESCONOCIDO: ID01
+-----LISTADO: 1
+[ ID12 -de-> en venta ;;; Sofa tres plazas ] (2026-06-11) --- Varias unidades --- (2026-10-10)
+-----
+CATEGORIA CONOCIDA: en venta
+CATEGORIA DESCONOCIDA: En venta
+DE CATEGORIA: Ocio ---  --- 
+CATEGORIA DESCONOCIDA: En venta
+NO BORRADO: ID30
+NO CAMBIADO: ID01
+ELIMINADOS: en venta
+NO BORRADO: ID05
+ANTERIORES A: 2026-10-10 ---  --- 
+NO CAMBIADO: ID12
+ANTERIORES A: 2027-01-01 ---  --- 
+ANTERIORES A: 2026-10-10 ---  --- 
+NO BORRADO: ID05

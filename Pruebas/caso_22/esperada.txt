@@ -1,0 +1,90 @@
+ANTERIORES A: 2024-01-01 ---  --- 
+INTRODUCIDO: ID12:::Libro usado:::Ocio:::Precio negociable:::2026-06-11:::2026-09-20
+-----LISTADO: 1
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+-----
+NO PURGADOS: 2025-06-15
+INTRODUCIDO: ID00:::Movil segunda mano:::Hogar:::Varias unidades:::2026-12-31:::2024-01-01
+CATEGORIA DESCONOCIDA: Regalo
+NO PURGADOS: 2025-06-15
+DESCONOCIDO: ID07
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+-----
+DE CATEGORIA: Intercambio ---  --- 
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+-----
+NO LOCALIZADO: A
+DE CATEGORIA: Ocio --- ID12 --- 
+NO CAMBIADO: ID10
+NO BORRADO: ID2
+NO ELIMINADOS: Compra
+-----LISTADO: 2
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+-----
+NO ELIMINADOS: Regalo
+NO CAMBIADO: A
+INTRODUCIDO: ID40:::Movil segunda mano:::Regalo:::Regalo incluido:::2026-09-20:::2025-06-15
+INTRODUCIDO: AA:::Sofa tres plazas:::Intercambio:::Buen estado general:::2027-01-01:::2026-09-20
+NO ELIMINADOS: en venta
+NO PURGADOS: 2026-06-11
+NO INTRODUCIDO: ID40:::Libro usado:::Regalo:::Buen estado general:::2026-12-31:::2026-03-05
+-----LISTADO: 4
+[ AA -de-> Intercambio ;;; Sofa tres plazas ] (2027-01-01) --- Buen estado general --- (2026-09-20)
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-09-20)
+[ ID40 -de-> Regalo ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2025-06-15)
+-----
+NO CAMBIADO: ID100
+CAMBIADO: ID12:::Libro usado:::Ocio:::Con algun detalle menor:::2026-10-10:::2025-06-15
+DE CATEGORIA: En venta ---  --- 
+DE CATEGORIA: Intercambio --- AA --- 
+INTRODUCIDO: ID100:::Libro usado:::Compra:::Precio negociable:::2026-06-11:::2026-02-14
+ELIMINADOS: Intercambio
+INTRODUCIDO: ZZ:::Libro usado:::Compra:::Precio negociable:::2024-01-01:::2026-03-05
+DE CATEGORIA: Ocio --- ID12 --- 
+DESCONOCIDO: ID20
+NO CAMBIADO: ID2
+-----LISTADO: 5
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID100 -de-> Compra ;;; Libro usado ] (2026-06-11) --- Precio negociable --- (2026-02-14)
+[ ID12 -de-> Ocio ;;; Libro usado ] (2026-10-10) --- Con algun detalle menor --- (2025-06-15)
+[ ID40 -de-> Regalo ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2025-06-15)
+[ ZZ -de-> Compra ;;; Libro usado ] (2024-01-01) --- Precio negociable --- (2026-03-05)
+-----
+NO CAMBIADO: ID01
+CAMBIADO: ID12:::Libro usado:::Ocio:::Entrega en mano:::2026-10-10:::2026-10-10
+ELIMINADOS: Ocio
+NO CAMBIADO: A
+INTRODUCIDO: ID01:::Bici de montana:::En venta:::Con algun detalle menor:::2026-09-01:::2026-09-20
+PURGADOS: 2026-03-05
+LOCALIZADO: ID00:::Movil segunda mano:::Hogar:::Varias unidades:::2026-12-31:::2024-01-01
+NO CAMBIADO: A
+INTRODUCIDO: ID05:::Silla paseo bebe:::Intercambio:::Precio negociable:::2026-12-31:::2026-12-31
+NO INTRODUCIDO: ID100:::Bici de montana:::Compra:::Buen estado general:::2024-01-01:::2026-10-10
+CAMBIADO: ID100:::Silla paseo bebe:::Regalo:::Con algun detalle menor:::2026-12-31:::2026-03-05
+INTRODUCIDO: ID20:::Libro usado:::Compra:::Casi nuevo poco uso:::2026-03-05:::2025-06-15
+NO ELIMINADOS: Ocio
+INTRODUCIDO: ID12:::Bici de montana:::Compra:::Varias unidades:::2026-06-11:::2026-02-14
+INTRODUCIDO: ID10:::Maleta cabina:::Ocio:::Casi nuevo poco uso:::2027-01-01:::2026-02-14
+CATEGORIA CONOCIDA: Intercambio
+INTRODUCIDO: A:::Maleta cabina:::Ocio:::Regalo incluido:::2026-06-11:::2026-09-01
+-----LISTADO: 9
+[ A -de-> Ocio ;;; Maleta cabina ] (2026-06-11) --- Regalo incluido --- (2026-09-01)
+[ ID00 -de-> Hogar ;;; Movil segunda mano ] (2026-12-31) --- Varias unidades --- (2024-01-01)
+[ ID01 -de-> En venta ;;; Bici de montana ] (2026-09-01) --- Con algun detalle menor --- (2026-09-20)
+[ ID05 -de-> Intercambio ;;; Silla paseo bebe ] (2026-12-31) --- Precio negociable --- (2026-12-31)
+[ ID10 -de-> Ocio ;;; Maleta cabina ] (2027-01-01) --- Casi nuevo poco uso --- (2026-02-14)
+[ ID100 -de-> Regalo ;;; Silla paseo bebe ] (2026-12-31) --- Con algun detalle menor --- (2026-03-05)
+[ ID12 -de-> Compra ;;; Bici de montana ] (2026-06-11) --- Varias unidades --- (2026-02-14)
+[ ID20 -de-> Compra ;;; Libro usado ] (2026-03-05) --- Casi nuevo poco uso --- (2025-06-15)
+[ ID40 -de-> Regalo ;;; Movil segunda mano ] (2026-09-20) --- Regalo incluido --- (2025-06-15)
+-----
+NO PURGADOS: 2025-06-15
+ANTERIORES A: 2026-10-10 --- A:::ID01:::ID12:::ID20:::ID40 --- 
+ELIMINADOS: Regalo
+DE CATEGORIA: Regalo ---  --- 
